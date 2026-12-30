@@ -3,12 +3,12 @@
  * the latest deploy; offline visitors still get the cached tools).
  * External requests (Google Analytics, etc.) pass straight through and are never cached.
  */
-var CACHE_NAME = 'cfr-v2';
+var CACHE_NAME = 'cfr-v3';
 var APP_SHELL = [
   './',
   './index.html',
-  './style.css?v=20261230b',
-  './app.js?v=20261230b',
+  './style.css?v=20261230c',
+  './app.js?v=20261230c',
   './manifest.webmanifest',
   './icon-192.png',
   './icon-512.png',

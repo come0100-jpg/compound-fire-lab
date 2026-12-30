@@ -1084,7 +1084,7 @@
       t('cfBdContrib') + ': ' + (r.contribFreq === 'annual'
         ? tpl('cfBdContribAnnualTpl', { amt: fmtMoney(r.contrib), years: r.years })
         : tpl('cfBdContribTpl', { amt: fmtMoney(r.contrib), years: r.years })),
-      t('cfRateLabel') + ': ' + pct1(r.rate * 100) + '% · ' + t(r.m === 12 ? 'cfCompMonthly' : r.m === 4 ? 'cfCompQuarterly' : 'cfCompAnnual') + ' · ' + t('rpLInfl') + ' ' + pct1(r.infl * 100) + '%',
+      t('rpLRate') + ': ' + pct1(r.rate * 100) + '% · ' + t(r.m === 12 ? 'cfCompMonthly' : r.m === 4 ? 'cfCompQuarterly' : 'cfCompAnnual') + ' · ' + t('rpLInfl') + ' ' + pct1(r.infl * 100) + '%',
       t('cfOutGrossLabel') + ': ' + fmtMoney(r.gross),
       t('cfBdTax') + ': ' + tpl('cfBdTaxTpl', { amt: fmtMoney(r.tax), rate: pct1(r.taxRate * 100) }),
       t('cfOutAfterTaxLabel') + ': ' + fmtMoney(r.afterTax),
