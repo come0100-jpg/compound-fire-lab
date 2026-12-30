@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    window.__cfrErrors = [];
+    window.addEventListener('error', function (e) { window.__cfrErrors.push(String(e.message || e.error || e)); });
+    window.addEventListener('unhandledrejection', function (e) { window.__cfrErrors.push('rejection: ' + String(e.reason)); });
+  </script>
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DNGVSZ3SN9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DNGVSZ3SN9');
+  </script>
+  <meta name="google-site-verification" content="7sjiQkniqBEq8O-aoL6-lUir7AMXsJ01keIUMbL_LYg">
+  <title>Compound Interest, Dividend &amp; FIRE Lab — Compound Growth, DRIP Dividend &amp; FIRE Calculator</title>
+  <meta name="description" content="Free compound interest simulator with tax and inflation, dividend reinvestment (DRIP) calculator with dividend growth and target monthly dividend date, and a FIRE calculator based on the 4% safe withdrawal rule (Lean / Regular / Fat FIRE). Save scenarios, compare them, copy a share link or CSV, and print a one-page PDF report. Everything runs in your browser.">
+  <meta name="robots" content="index,follow">
+  <meta name="keywords" content="compound interest calculator, dividend calculator, DRIP calculator, dividend reinvestment, dividend growth, FIRE calculator, financial independence retire early, safe withdrawal rate, 4% rule, SWR, Lean FIRE, Fat FIRE, FIRE number, investment growth chart, compound interest with monthly contributions, 복리 계산기, 적립식 복리, 배당 재투자 계산기, DRIP 계산기, 배당 성장 계산기, FIRE 계산기, 파이어 계산기, 은퇴 자금 계산기, 안전인출률, 4% 룰, 경제적 자유, 목표 월 배당금">
+  <link rel="canonical" href="https://come0100-jpg.github.io/compound-fire-lab/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Compound Interest, Dividend &amp; FIRE Lab">
+  <meta property="og:title" content="Compound Interest, Dividend &amp; FIRE Lab — Compound Growth, DRIP Dividend &amp; FIRE Calculator">
+  <meta property="og:description" content="Compound interest simulator with tax and inflation, DRIP dividend reinvestment calculator with target monthly dividend date, and a FIRE calculator with Lean / Regular / Fat FIRE targets and a one-page PDF report.">
+  <meta property="og:url" content="https://come0100-jpg.github.io/compound-fire-lab/">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Crect x='13' y='36' width='8' height='18' rx='2' fill='%23fff'/%3E%3Crect x='25' y='28' width='8' height='26' rx='2' fill='%23fff'/%3E%3Crect x='37' y='20' width='8' height='34' rx='2' fill='%23fff'/%3E%3Cpath d='M12 30L30 18L44 22L54 10' stroke='%236ee7b7' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Compound &amp; FIRE Lab">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="style.css?v=20261230a">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Compound Interest, Dividend & FIRE Lab — Compound Growth, DRIP Dividend & FIRE Calculator",
+    "url": "https://come0100-jpg.github.io/compound-fire-lab/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "inLanguage": ["en", "ko"],
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "featureList": [
+      "Compound interest simulator: initial investment, monthly or annual contributions, years, annual return, monthly/quarterly/annual compounding, dividend & interest tax rate (KR 15.4% / US 15% / custom), inflation-adjusted real value, principal vs gains split, SVG growth chart and year-by-year table",
+      "Dividend reinvestment (DRIP) calculator: annual dividend yield, dividend growth, share price growth, dividend tax, DRIP ON vs OFF comparison, year-by-year after-tax dividends, and the date the target monthly dividend is reached",
+      "FIRE calculator: current age, target retirement age, invested assets, monthly savings, expected return, inflation, retirement monthly expenses, safe withdrawal rate (4% / 3.5% / 3% / custom), FIRE target, Lean / Regular / Fat FIRE comparison, projected FIRE age and required monthly savings",
+      "Scenario summary and comparison: save scenarios in your browser, share link, copy summary text or CSV, and print a one-page PDF report",
+      "English and Korean (?lang=ko), KRW / USD display, dark mode, mobile 390px layout, installable offline web app (PWA)"
+    ],
+    "description": "Free finance calculator: compound interest with tax and inflation, dividend reinvestment (DRIP) with target monthly dividend date, and FIRE (financial independence) targets with safe withdrawal rate. All calculations run in your browser.",
+    "publisher": { "@type": "Organization", "name": "Everyday Smart Living", "url": "https://everydaysmartliving-tips.blogspot.com" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="top" aria-label="Compound Interest, Dividend &amp; FIRE Lab">
+        <span class="brand-mark" aria-hidden="true">📈</span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand">Compound &amp; FIRE Lab</span>
+          <span class="brand-tag" data-i18n="brandTag">Compound · DRIP · FIRE</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button class="cur-toggle" id="cur-toggle" type="button" aria-label="Switch currency">
+          <span id="cur-label">₩ KRW</span>
+        </button>
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language">
+          <span id="lang-label">한국어</span>
+        </button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <span class="theme-label" id="theme-label" data-i18n="themeDark">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="hero-kicker" data-i18n="heroKicker">Compound growth · Dividend reinvestment · Financial independence</p>
+        <h1 class="hero-title" data-i18n="heroTitle">See what your money becomes — compounding, dividends reinvested, and the number you need to retire.</h1>
+        <p class="hero-sub" data-i18n="heroSub">Run a compound interest simulation with tax and inflation, check how reinvested dividends (DRIP) grow your income and when you reach a target monthly dividend, and find your FIRE number with a safe withdrawal rate. Save scenarios, compare them side by side, and print a one-page report.</p>
+        <ul class="hero-chips">
+          <li data-i18n="heroChip1">Compound growth · tax · inflation</li>
+          <li data-i18n="heroChip2">DRIP ON vs OFF · target monthly dividend</li>
+          <li data-i18n="heroChip3">FIRE number · Lean / Regular / Fat</li>
+          <li data-i18n="heroChip4">Scenario comparison · 1-page PDF</li>
+        </ul>
+        <p class="hero-notice"><span class="notice-mark" aria-hidden="true">i</span><span data-i18n="heroNotice">For education and planning only. Returns, dividends and inflation are assumptions you enter — not guarantees. Tax is a simplified single rate on total gains, and nothing here is investment, tax or legal advice.</span></p>
+      </div>
+    </section>
+
+    <nav class="tab-nav-wrap" aria-label="Tool tabs">
+      <div class="container">
+        <div class="tab-nav" role="tablist" aria-label="Choose a tool">
+          <button class="tab-btn active" type="button" role="tab" id="tab-btn-compound" aria-controls="panel-compound" aria-selected="true" data-tab="compound">
+            <span class="tab-no">01</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabCompound">Compound interest</span><span class="tab-sub" data-i18n="tabCompoundSub">Growth · tax · inflation</span></span>
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-btn-dividend" aria-controls="panel-dividend" aria-selected="false" tabindex="-1" data-tab="dividend">
+            <span class="tab-no">02</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabDividend">Dividend (DRIP)</span><span class="tab-sub" data-i18n="tabDividendSub">Reinvest ON vs OFF · target income</span></span>
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-btn-fire" aria-controls="panel-fire" aria-selected="false" tabindex="-1" data-tab="fire">
+            <span class="tab-no">03</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabFire">FIRE number</span><span class="tab-sub" data-i18n="tabFireSub">4% rule · Lean / Regular / Fat</span></span>
+          </button>
+          <button class="tab-btn" type="button" role="tab" id="tab-btn-report" aria-controls="panel-report" aria-selected="false" tabindex="-1" data-tab="report">
+            <span class="tab-no">04</span>
+            <span class="tab-text"><span class="tab-name" data-i18n="tabReport">Report &amp; compare</span><span class="tab-sub" data-i18n="tabReportSub">Scenarios · share · CSV · PDF</span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===================== TAB 1: Compound interest ===================== -->
+    <section class="tab-panel active" id="panel-compound" data-panel="compound" role="tabpanel" aria-labelledby="tab-btn-compound">
+      <div class="container">
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="cfTitle">Compound interest simulator</h2>
+          <p class="panel-lead" data-i18n="cfLead">Enter your starting amount, how much you add, for how long, and an expected annual return. The result shows the nominal, after-tax and inflation-adjusted (real) value, how much of it is your own money versus growth, and a year-by-year chart and table.</p>
+        </div>
+        <div class="panel-grid">
+          <div class="card">
+            <h3 class="card-title"><span class="step-dot">1</span><span data-i18n="cfInputTitle">Investment and assumptions</span></h3>
+            <p class="param-line"><span data-i18n="curLineLabel">Currency (header button)</span> <strong id="cf-cur-tag">₩ KRW</strong> <span data-i18n="curLineNote">— display unit only; no exchange-rate conversion.</span></p>
+
+            <label class="field">
+              <span class="field-label" data-i18n="cfInitialLabel">Initial investment</span>
+              <span class="field-suffix"><span class="suffix" id="cf-initial-sym">₩</span><input type="number" id="cf-initial" inputmode="numeric" min="0" max="1000000000000" step="100000" value="10000000"></span>
+            </label>
+
+            <fieldset class="field">
+              <legend class="field-label" data-i18n="cfFreqLabel">Contribution schedule</legend>
+              <div class="seg">
+                <label><input type="radio" name="cf-freq" value="monthly" checked><span data-i18n="cfFreqMonthly">Monthly</span></label>
+                <label><input type="radio" name="cf-freq" value="annual"><span data-i18n="cfFreqAnnual">Annual (once a year)</span></label>
+              </div>
+            </fieldset>
+
+            <label class="field">
+              <span class="field-label" data-i18n="cfContribLabel">Contribution amount</span>
+              <span class="field-suffix"><span class="suffix" id="cf-contrib-sym">₩</span><input type="number" id="cf-contrib" inputmode="numeric" min="0" max="100000000000" step="50000" value="500000"></span>
+              <span class="field-hint" data-i18n="cfContribHint">Each contribution is added at the end of its compounding period (a month, a quarter or a year) and starts earning from the next period.</span>
+            </label>
+
+            <div class="field-row">
+              <label class="field">
+                <span class="field-label" data-i18n="cfYearsLabel">Investment period (years)</span>
+                <input type="number" id="cf-years" inputmode="numeric" min="1" max="60" step="1" value="20">
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="cfRateLabel">Expected annual return (%)</span>
+                <input type="number" id="cf-rate" inputmode="decimal" min="0" max="30" step="0.1" value="7">
+              </label>
+            </div>
+
+            <fieldset class="field">
+              <legend class="field-label" data-i18n="cfCompLabel">Compounding frequency</legend>
+              <div class="seg">
+                <label><input type="radio" name="cf-comp" value="12" checked><span data-i18n="cfCompMonthly">Monthly</span></label>
+                <label><input type="radio" name="cf-comp" value="4"><span data-i18n="cfCompQuarterly">Quarterly</span></label>
+                <label><input type="radio" name="cf-comp" value="1"><span data-i18n="cfCompAnnual">Annual</span></label>
+              </div>
+              <span class="field-hint" data-i18n="cfCompHint">Interest is credited at this rate ÷ periods per year (7% annually = 0.5833% a month when compounded monthly). More frequent compounding grows a little faster.</span>
+            </fieldset>
+
+            <div class="field-row">
+              <label class="field">
+                <span class="field-label" data-i18n="cfTaxLabel">Dividend / interest tax</span>
+                <select id="cf-tax">
+                  <option value="15.4" selected data-i18n="taxKR">Korea 15.4% (income tax + local)</option>
+                  <option value="15" data-i18n="taxUS">United States 15%</option>
+                  <option value="9" data-i18n="taxKR9">Korea 9% (e.g. ISA)</option>
+                  <option value="0" data-i18n="taxZero">0% (tax-free)</option>
+                  <option value="custom" data-i18n="taxCustom">Custom…</option>
+                </select>
+              </label>
+              <label class="field" id="cf-tax-custom-field" hidden>
+                <span class="field-label" data-i18n="taxCustomLabel">Custom tax rate (%)</span>
+                <input type="number" id="cf-tax-custom" inputmode="decimal" min="0" max="60" step="0.1" value="15.4">
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="cfInflLabel">Inflation rate (%)</span>
+                <input type="number" id="cf-infl" inputmode="decimal" min="0" max="20" step="0.1" value="2.5">
+              </label>
+            </div>
+
+            <label class="check-row">
+              <input type="checkbox" id="cf-real" checked>
+              <span data-i18n="cfRealLabel">Show real value (after-tax result converted to today's money by inflation)</span>
+            </label>
+
+            <div class="result-actions">
+              <button class="btn" type="button" id="cf-example" data-i18n="exampleBtn">Load example</button>
+            </div>
+          </div>
+
+          <div class="card result-card">
+            <div class="result-head">
+              <span class="result-badge" data-i18n="resultBadge">RESULT</span>
+              <h3 class="result-title" data-i18n="cfResultTitle">After-tax final wealth</h3>
+            </div>
+            <div class="result-total">
+              <span class="result-total-label" data-i18n="cfOutAfterTaxLabel">After-tax value at the end</span>
+              <span class="result-total-value" id="cf-out-aftertax">—</span>
+              <span class="result-status" id="cf-out-status">—</span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric"><span class="metric-label" data-i18n="cfOutGrossLabel">Nominal value (before tax)</span><span class="metric-value" id="cf-out-gross">—</span><span class="metric-sub" id="cf-out-gross-sub">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="cfOutPrincipalLabel">Total money invested</span><span class="metric-value" id="cf-out-principal">—</span><span class="metric-sub" id="cf-out-principal-sub">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="cfOutGainLabel">After-tax gain</span><span class="metric-value" id="cf-out-gain">—</span><span class="metric-sub" id="cf-out-gain-sub">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="cfOutRealLabel">Real value (today's money)</span><span class="metric-value" id="cf-out-real">—</span><span class="metric-sub" id="cf-out-real-sub">—</span></div>
+            </div>
+            <div class="highlight-box">
+              <div class="highlight-row"><span class="highlight-label" data-i18n="cfBdInitial">Initial investment</span><span class="highlight-value" id="cf-bd-initial">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="cfBdContrib">Contributions</span><span class="highlight-value" id="cf-bd-contrib">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="cfBdPrincipal">Total invested (principal)</span><span class="highlight-value" id="cf-bd-principal">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="cfBdGain">Growth before tax</span><span class="highlight-value" id="cf-bd-gain">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="cfBdTax">Tax</span><span class="highlight-value" id="cf-bd-tax">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="cfBdRatio">Principal vs growth</span><span class="highlight-value" id="cf-bd-ratio">—</span></div>
+              <div class="highlight-row highlight-row-big"><span class="highlight-label" data-i18n="cfBdAfterTax">After-tax value</span><span class="highlight-value" id="cf-bd-aftertax">—</span></div>
+              <p class="highlight-sub" data-i18n="cfOutNote">Tax is applied once at the end on total gains (nominal value − principal) at the rate you choose. Real value divides the after-tax value by (1 + inflation)^years.</p>
+            </div>
+            <div class="result-actions">
+              <button class="btn btn-primary" type="button" id="cf-save" data-i18n="saveScenarioBtn">＋ Save as scenario</button>
+              <button class="btn" type="button" id="cf-copy" data-i18n="copyResultBtn">Copy result</button>
+            </div>
+            <p class="result-note" data-i18n="cfResNote">Model: the balance grows by return ÷ compounding periods each period, and each contribution is added at the end of the period after that growth. Example: 10,000,000 at 7% compounded monthly for 20 years becomes 10,000,000 × (1 + 0.07/12)^240 ≈ 40,387,344 before tax. Actual investment returns vary and can be negative; this is an illustration, not a forecast.</p>
+          </div>
+        </div>
+
+        <div class="card chart-card" style="margin-top:18px">
+          <p class="chart-title" data-i18n="cfChartTitle">Growth by year — principal, total and real value</p>
+          <p class="chart-sub" data-i18n="cfChartSub">Teal area: nominal value before tax · blue area: money you put in · dashed line: after-tax value in today's money.</p>
+          <div class="chart-wrap" id="cf-chart" role="img" aria-label="Compound growth chart"></div>
+          <ul class="chart-legend">
+            <li><span class="legend-swatch l1"></span><span data-i18n="cfLegendGross">Nominal value (pre-tax)</span></li>
+            <li><span class="legend-swatch l3"></span><span data-i18n="cfLegendPrincipal">Principal invested</span></li>
+            <li><span class="legend-swatch dash"></span><span data-i18n="cfLegendReal">Real value (after tax, today's money)</span></li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h3 class="card-title"><span class="step-dot">2</span><span data-i18n="cfTableTitle">Year-by-year table</span></h3>
+          <div class="table-wrap">
+            <table class="data-table" id="cf-table">
+              <thead>
+                <tr>
+                  <th data-i18n="thYear">Year</th>
+                  <th data-i18n="thPrincipal">Money invested</th>
+                  <th data-i18n="thGross">Nominal value</th>
+                  <th data-i18n="thTax">Tax</th>
+                  <th data-i18n="thAfterTax">After-tax value</th>
+                  <th data-i18n="thReal">Real value (today's money)</th>
+                </tr>
+              </thead>
+              <tbody id="cf-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TAB 2: Dividend (DRIP) ===================== -->
+    <section class="tab-panel" id="panel-dividend" data-panel="dividend" role="tabpanel" aria-labelledby="tab-btn-dividend" hidden>
+      <div class="container">
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="dvTitle">Dividend reinvestment (DRIP) calculator</h2>
+          <p class="panel-lead" data-i18n="dvLead">Enter your portfolio, how much you add, the annual dividend yield, and how fast dividends and the share price grow. Compare reinvesting every dividend (DRIP ON) with taking the cash (DRIP OFF), see your after-tax dividend each month, and find when you reach a target monthly dividend.</p>
+        </div>
+        <div class="panel-grid">
+          <div class="card">
+            <h3 class="card-title"><span class="step-dot">1</span><span data-i18n="dvInputTitle">Portfolio and dividend assumptions</span></h3>
+            <p class="param-line"><span data-i18n="curLineLabel">Currency (header button)</span> <strong id="dv-cur-tag">₩ KRW</strong> <span data-i18n="curLineNote">— display unit only; no exchange-rate conversion.</span></p>
+
+            <div class="field-row">
+              <label class="field">
+                <span class="field-label" data-i18n="dvInitialLabel">Initial investment</span>
+                <span class="field-suffix"><span class="suffix" id="dv-initial-sym">₩</span><input type="number" id="dv-initial" inputmode="numeric" min="0" max="1000000000000" step="100000" value="10000000"></span>
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="dvMonthlyLabel">Monthly contribution</span>
+                <span class="field-suffix"><span class="suffix" id="dv-monthly-sym">₩</span><input type="number" id="dv-monthly" inputmode="numeric" min="0" max="100000000000" step="50000" value="500000"></span>
+              </label>
+            </div>
+
+            <div class="field-row-3">
+              <label class="field">
+                <span class="field-label" data-i18n="dvYearsLabel">Period (years)</span>
+                <input type="number" id="dv-years" inputmode="numeric" min="1" max="60" step="1" value="20">
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="dvYieldLabel">Dividend yield (%)</span>
+                <input type="number" id="dv-yield" inputmode="decimal" min="0" max="30" step="0.1" value="3.5">
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="dvDgLabel">Dividend growth (%)</span>
+                <input type="number" id="dv-dg" inputmode="decimal" min="-20" max="30" step="0.1" value="5">
+              </label>
+            </div>
+
+            <div class="field-row">
+              <label class="field">
+                <span class="field-label" data-i18n="dvPgLabel">Share price growth (%)</span>
+                <input type="number" id="dv-pg" inputmode="decimal" min="-20" max="30" step="0.1" value="5">
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="dvTaxLabel">Dividend tax (%)</span>
+                <select id="dv-tax">
+                  <option value="15.4" selected data-i18n="taxKR">Korea 15.4% (income tax + local)</option>
+                  <option value="15" data-i18n="taxUS">United States 15%</option>
+                  <option value="9" data-i18n="taxKR9">Korea 9% (e.g. ISA)</option>
+                  <option value="0" data-i18n="taxZero">0% (tax-free)</option>
+                  <option value="custom" data-i18n="taxCustom">Custom…</option>
+                </select>
+              </label>
+            </div>
+            <label class="field" id="dv-tax-custom-field" hidden style="margin-top:-6px">
+              <span class="field-label" data-i18n="taxCustomLabel">Custom tax rate (%)</span>
+              <input type="number" id="dv-tax-custom" inputmode="decimal" min="0" max="60" step="0.1" value="15.4">
+            </label>
+
+            <label class="field">
+              <span class="field-label" data-i18n="dvTargetLabel">Target monthly dividend (after tax)</span>
+              <span class="field-suffix"><span class="suffix" id="dv-target-sym">₩</span><input type="number" id="dv-target" inputmode="numeric" min="0" max="1000000000" step="100000" value="1000000"></span>
+              <span class="field-hint" data-i18n="dvTargetHint">For example ₩1,000,000 a month in Korea, or $1,000 a month in the US. We report the year (and month) when the reinvested portfolio's after-tax dividend first covers it.</span>
+            </label>
+
+            <div class="result-actions">
+              <button class="btn" type="button" id="dv-example" data-i18n="exampleBtn">Load example</button>
+            </div>
+          </div>
+
+          <div class="card result-card">
+            <div class="result-head">
+              <span class="result-badge" data-i18n="resultBadge">RESULT</span>
+              <h3 class="result-title" data-i18n="dvResultTitle">After-tax dividend at the end of the period (DRIP ON)</h3>
+            </div>
+            <div class="result-total">
+              <span class="result-total-label" data-i18n="dvOutAnnualLabel">Annual after-tax dividend in the final year</span>
+              <span class="result-total-value" id="dv-out-annual">—</span>
+              <span class="result-status" id="dv-out-status">—</span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric"><span class="metric-label" data-i18n="dvOutMonthlyLabel">Final year monthly dividend (after tax)</span><span class="metric-value" id="dv-out-monthly">—</span><span class="metric-sub" id="dv-out-monthly-sub">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="dvOutAchieveLabel">Target monthly dividend reached</span><span class="metric-value" id="dv-out-achieve">—</span><span class="metric-sub" id="dv-out-achieve-sub">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="dvOutPortOnLabel">Final portfolio (DRIP ON)</span><span class="metric-value" id="dv-out-port-on">—</span><span class="metric-sub" id="dv-out-port-on-sub">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="dvOutDripLabel">DRIP advantage (ON − OFF)</span><span class="metric-value" id="dv-out-drip">—</span><span class="metric-sub" id="dv-out-drip-sub">—</span></div>
+            </div>
+
+            <div class="compare-grid">
+              <div class="compare-cell is-accent">
+                <p class="compare-head" data-i18n="dvOnHead">DRIP ON — reinvest dividends</p>
+                <span class="metric-label" data-i18n="dvOnValueLabel">Final portfolio value</span>
+                <span class="metric-value" id="dv-on-value">—</span>
+                <span class="metric-sub" id="dv-on-cum">—</span>
+              </div>
+              <div class="compare-cell">
+                <p class="compare-head" data-i18n="dvOffHead">DRIP OFF — take cash</p>
+                <span class="metric-label" data-i18n="dvOffValueLabel">Final portfolio value</span>
+                <span class="metric-value" id="dv-off-value">—</span>
+                <span class="metric-sub" id="dv-off-cum">—</span>
+              </div>
+            </div>
+
+            <div class="highlight-box">
+              <div class="highlight-row"><span class="highlight-label" data-i18n="dvBdInitial">Initial investment</span><span class="highlight-value" id="dv-bd-initial">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="dvBdContrib">Total added contributions</span><span class="highlight-value" id="dv-bd-contrib">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="dvBdY0">Starting dividend yield</span><span class="highlight-value" id="dv-bd-y0">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="dvBdYfinal">Yield in the final year</span><span class="highlight-value" id="dv-bd-yfinal">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="dvBdGross">Final year dividend (before tax)</span><span class="highlight-value" id="dv-bd-gross">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="dvBdTax">Tax on it</span><span class="highlight-value" id="dv-bd-tax">—</span></div>
+              <div class="highlight-row highlight-row-big"><span class="highlight-label" data-i18n="dvBdNet">Final year after-tax dividend</span><span class="highlight-value" id="dv-bd-net">—</span></div>
+              <p class="highlight-sub" data-i18n="dvOutNote">Each year: dividend = portfolio value at the start of the year × that year's yield, where the yield changes by (1 + dividend growth) ÷ (1 + share price growth) per year. Dividends are taxed at the rate you choose. With DRIP ON the after-tax dividend is reinvested at the year end; with DRIP OFF it is paid out as cash. Monthly contributions are added at each year end.</p>
+            </div>
+            <div class="result-actions">
+              <button class="btn btn-primary" type="button" id="dv-save" data-i18n="saveScenarioBtn">＋ Save as scenario</button>
+              <button class="btn" type="button" id="dv-copy" data-i18n="copyResultBtn">Copy result</button>
+            </div>
+            <p class="result-note" data-i18n="dvResNote">Dividends are not guaranteed and share prices can fall. This model assumes a steady yield, steady dividend growth and steady share-price growth every year; real companies cut, pause or raise dividends and prices move up and down. For education only — not investment advice.</p>
+          </div>
+        </div>
+
+        <div class="card chart-card" style="margin-top:18px">
+          <p class="chart-title" data-i18n="dvChartTitle">Portfolio value by year — DRIP ON vs OFF</p>
+          <p class="chart-sub" data-i18n="dvChartSub">Teal: dividends reinvested · gold: dividends taken as cash (not reinvested).</p>
+          <div class="chart-wrap" id="dv-chart" role="img" aria-label="DRIP comparison chart"></div>
+          <ul class="chart-legend">
+            <li><span class="legend-swatch l1"></span><span data-i18n="dvLegendOn">DRIP ON — portfolio value</span></li>
+            <li><span class="legend-swatch l2"></span><span data-i18n="dvLegendOff">DRIP OFF — portfolio value</span></li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h3 class="card-title"><span class="step-dot">2</span><span data-i18n="dvTableTitle">Year-by-year dividends (DRIP ON)</span></h3>
+          <div class="table-wrap">
+            <table class="data-table" id="dv-table">
+              <thead>
+                <tr>
+                  <th data-i18n="thYear">Year</th>
+                  <th data-i18n="dvThYield">Yield</th>
+                  <th data-i18n="dvThOnValue">DRIP ON value</th>
+                  <th data-i18n="dvThGross">Dividend (pre-tax)</th>
+                  <th data-i18n="dvThNet">Dividend (after tax)</th>
+                  <th data-i18n="dvThMonthly">Monthly (after tax)</th>
+                  <th data-i18n="dvThOffValue">DRIP OFF value</th>
+                </tr>
+              </thead>
+              <tbody id="dv-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TAB 3: FIRE ===================== -->
+    <section class="tab-panel" id="panel-fire" data-panel="fire" role="tabpanel" aria-labelledby="tab-btn-fire" hidden>
+      <div class="container">
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="fiTitle">FIRE (financial independence) calculator</h2>
+          <p class="panel-lead" data-i18n="fiLead">Your FIRE number is the retirement monthly expenses × 12 ÷ safe withdrawal rate. Enter your age, assets, savings and expenses to see your target, the Lean / Regular / Fat FIRE bands, the age you reach it at your current pace, and — if you are short — how much you would need to save each month.</p>
+        </div>
+        <div class="panel-grid">
+          <div class="card">
+            <h3 class="card-title"><span class="step-dot">1</span><span data-i18n="fiInputTitle">Your numbers</span></h3>
+            <p class="param-line"><span data-i18n="curLineLabel">Currency (header button)</span> <strong id="fi-cur-tag">₩ KRW</strong> <span data-i18n="curLineNote">— display unit only; no exchange-rate conversion.</span></p>
+
+            <div class="field-row">
+              <label class="field">
+                <span class="field-label" data-i18n="fiAgeLabel">Current age</span>
+                <input type="number" id="fi-age" inputmode="numeric" min="15" max="85" step="1" value="35">
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="fiRetireLabel">Target retirement age</span>
+                <input type="number" id="fi-retire" inputmode="numeric" min="16" max="95" step="1" value="55">
+              </label>
+            </div>
+
+            <div class="field-row">
+              <label class="field">
+                <span class="field-label" data-i18n="fiAssetsLabel">Current invested assets</span>
+                <span class="field-suffix"><span class="suffix" id="fi-assets-sym">₩</span><input type="number" id="fi-assets" inputmode="numeric" min="0" max="1000000000000" step="1000000" value="30000000"></span>
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="fiMonthlyLabel">Monthly savings</span>
+                <span class="field-suffix"><span class="suffix" id="fi-monthly-sym">₩</span><input type="number" id="fi-monthly" inputmode="numeric" min="0" max="1000000000" step="100000" value="1000000"></span>
+              </label>
+            </div>
+
+            <div class="field-row">
+              <label class="field">
+                <span class="field-label" data-i18n="fiRateLabel">Expected annual return (%)</span>
+                <input type="number" id="fi-rate" inputmode="decimal" min="0" max="30" step="0.1" value="7">
+              </label>
+              <label class="field">
+                <span class="field-label" data-i18n="fiInflLabel">Inflation (%)</span>
+                <input type="number" id="fi-infl" inputmode="decimal" min="0" max="20" step="0.1" value="2.5">
+              </label>
+            </div>
+
+            <label class="field">
+              <span class="field-label" data-i18n="fiExpenseLabel">Retirement monthly living expenses (today's money)</span>
+              <span class="field-suffix"><span class="suffix" id="fi-expense-sym">₩</span><input type="number" id="fi-expense" inputmode="numeric" min="0" max="1000000000" step="100000" value="2500000"></span>
+            </label>
+
+            <fieldset class="field">
+              <legend class="field-label" data-i18n="fiSwrLabel">Safe withdrawal rate (SWR, % a year)</legend>
+              <div class="preset-row" id="fi-swr-presets">
+                <button class="preset-btn is-active" type="button" data-swr="4">4%</button>
+                <button class="preset-btn" type="button" data-swr="3.5">3.5%</button>
+                <button class="preset-btn" type="button" data-swr="3.25">3.25%</button>
+                <button class="preset-btn" type="button" data-swr="3">3%</button>
+              </div>
+              <label class="field" style="margin-bottom:6px">
+                <span class="field-label" data-i18n="fiSwrInputLabel">SWR used (%)</span>
+                <input type="number" id="fi-swr" inputmode="decimal" min="1" max="12" step="0.05" value="4">
+              </label>
+              <span class="field-hint" data-i18n="fiSwrHint">The 4% rule (Trinity study) says withdrawing 4% of the portfolio in the first year, adjusted for inflation, historically lasted 30 years. Many people use 3–3.5% for a longer retirement or extra safety. A lower SWR means a larger target.</span>
+            </fieldset>
+
+            <div class="result-actions">
+              <button class="btn" type="button" id="fi-example" data-i18n="exampleBtn">Load example</button>
+            </div>
+          </div>
+
+          <div class="card result-card">
+            <div class="result-head">
+              <span class="result-badge" data-i18n="resultBadge">RESULT</span>
+              <h3 class="result-title" data-i18n="fiResultTitle">Your FIRE number</h3>
+            </div>
+            <div class="result-total">
+              <span class="result-total-label" data-i18n="fiOutTargetLabel">FIRE target — in today's money</span>
+              <span class="result-total-value" id="fi-out-target">—</span>
+              <span class="result-status" id="fi-out-target-nom">—</span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric"><span class="metric-label" data-i18n="fiOutProjLabel">Projected assets at retirement age</span><span class="metric-value" id="fi-out-proj">—</span><span class="metric-sub" id="fi-out-proj-sub">—</span></div>
+              <div class="metric"><span class="metric-label" data-i18n="fiOutFireAgeLabel">FIRE age at this pace</span><span class="metric-value" id="fi-out-fireage">—</span><span class="metric-sub" id="fi-out-fireage-sub">—</span></div>
+              <div class="metric"><span class="metric-label" id="fi-out-gap-label" data-i18n="fiOutGapLabel">Surplus at target retirement</span><span class="metric-value" id="fi-out-gap">—</span><span class="metric-sub" id="fi-out-gap-sub">—</span></div>
+              <div class="metric"><span class="metric-label" id="fi-out-req-label" data-i18n="fiOutReqLabel">Monthly savings needed</span><span class="metric-value" id="fi-out-required">—</span><span class="metric-sub" id="fi-out-required-sub">—</span></div>
+            </div>
+
+            <div class="tier-list">
+              <div class="tier-row">
+                <span class="tier-name" data-i18n="fiTierLean">Lean FIRE</span>
+                <span class="tier-bar"><span class="tier-fill is-lean" id="fi-lean-fill" style="width:0%"></span></span>
+                <span class="tier-val"><span id="fi-lean-target">—</span><small id="fi-lean-val">—</small></span>
+              </div>
+              <div class="tier-row">
+                <span class="tier-name" data-i18n="fiTierRegular">Regular FIRE</span>
+                <span class="tier-bar"><span class="tier-fill" id="fi-regular-fill" style="width:0%"></span></span>
+                <span class="tier-val"><span id="fi-regular-target">—</span><small id="fi-regular-val">—</small></span>
+              </div>
+              <div class="tier-row">
+                <span class="tier-name" data-i18n="fiTierFat">Fat FIRE</span>
+                <span class="tier-bar"><span class="tier-fill is-fat" id="fi-fat-fill" style="width:0%"></span></span>
+                <span class="tier-val"><span id="fi-fat-target">—</span><small id="fi-fat-val">—</small></span>
+              </div>
+            </div>
+            <p class="inline-note" data-i18n="fiTierNote">Bars show how much of each band's target (at your retirement age, in future money) your projected assets cover at your target retirement age. Lean = 70% of your expenses, Regular = 100%, Fat = 150%.</p>
+
+            <div class="highlight-box">
+              <div class="highlight-row"><span class="highlight-label" data-i18n="fiBdAssets">Current assets</span><span class="highlight-value" id="fi-bd-assets">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="fiBdYears">Years to target retirement</span><span class="highlight-value" id="fi-bd-years">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="fiBdContributed">Savings added until retirement age</span><span class="highlight-value" id="fi-bd-save">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="fiBdTargetNom">Target at retirement age (future money)</span><span class="highlight-value" id="fi-bd-targetnom">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="fiBdProj">Projected assets at retirement age (future money)</span><span class="highlight-value" id="fi-bd-proj">—</span></div>
+              <div class="highlight-row"><span class="highlight-label" data-i18n="fiBdWithdraw">First-year monthly withdrawal at that portfolio</span><span class="highlight-value" id="fi-bd-withdraw">—</span></div>
+              <div class="highlight-row highlight-row-big"><span class="highlight-label" data-i18n="fiBdFinal">Outlook</span><span class="highlight-value" id="fi-bd-final">—</span></div>
+              <p class="highlight-sub" id="fi-out-note">—</p>
+            </div>
+            <div class="result-actions">
+              <button class="btn btn-primary" type="button" id="fi-save" data-i18n="saveScenarioBtn">＋ Save as scenario</button>
+              <button class="btn" type="button" id="fi-copy" data-i18n="copyResultBtn">Copy result</button>
+            </div>
+            <p class="result-note" data-i18n="fiResNote">Projection: assets grow at the expected return and each year's 12 × monthly savings are added at the year end. The FIRE target rises with inflation every year, so the target at a later age is larger. The safe withdrawal rate is a planning rule of thumb, not a guarantee — sequence of returns, taxes, health costs and pension income (such as the Korean National Pension or US Social Security) are not modeled and can change the answer.</p>
+          </div>
+        </div>
+
+        <div class="card chart-card" style="margin-top:18px">
+          <p class="chart-title" data-i18n="fiChartTitle">Projected assets vs FIRE target by age</p>
+          <p class="chart-sub" data-i18n="fiChartSub">Teal: projected portfolio in future money · gold dashed: FIRE target growing with inflation.</p>
+          <div class="chart-wrap" id="fi-chart" role="img" aria-label="FIRE projection chart"></div>
+          <ul class="chart-legend">
+            <li><span class="legend-swatch l1"></span><span data-i18n="fiLegendProj">Projected assets</span></li>
+            <li><span class="legend-swatch l2"></span><span data-i18n="fiLegendTarget">FIRE target (inflation-adjusted)</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TAB 4: Report ===================== -->
+    <section class="tab-panel" id="panel-report" data-panel="report" role="tabpanel" aria-labelledby="tab-btn-report" hidden>
+      <div class="container">
+        <div class="print-head print-only">
+          <h1 data-i18n="rpPrintTitle">Compound · Dividend · FIRE Report</h1>
+          <p><span data-i18n="rpPrintDate">Generated</span>: <span id="rp-date">—</span> · Everyday Smart Living · come0100-jpg.github.io/compound-fire-lab</p>
+        </div>
+        <div class="panel-head">
+          <h2 class="panel-title" data-i18n="rpTitle">Summary, scenarios &amp; one-page report</h2>
+          <p class="panel-lead" data-i18n="rpLead">This page collects the results of all three calculators. Save different assumptions as scenarios to compare them side by side, copy a share link, copy the summary or CSV, or print a one-page PDF report.</p>
+        </div>
+
+        <div class="card" id="rp-summary">
+          <h3 class="card-title"><span class="step-dot">1</span><span data-i18n="rpSummaryTitle">Current scenario summary</span></h3>
+          <div class="report-block">
+            <h4 data-i18n="tabCompound">Compound interest</h4>
+            <dl class="report-kv" id="rp-cf-list"></dl>
+          </div>
+          <div class="report-block">
+            <h4 data-i18n="tabDividend">Dividend (DRIP)</h4>
+            <dl class="report-kv" id="rp-dv-list"></dl>
+          </div>
+          <div class="report-block">
+            <h4 data-i18n="tabFire">FIRE number</h4>
+            <dl class="report-kv" id="rp-fi-list"></dl>
+          </div>
+          <p class="legal-note" data-i18n="rpNote">For education and planning only. Returns, dividends and inflation are assumptions you entered, not guarantees. Tax is a simplified single rate on total gains; nothing here is investment, tax or legal advice. All calculations run in your browser and your inputs stay in this device's localStorage.</p>
+        </div>
+
+        <div class="card no-print" id="rp-save-card" style="margin-top:18px">
+          <h3 class="card-title"><span class="step-dot">2</span><span data-i18n="rpSaveTitle">Save this scenario</span></h3>
+          <div class="field-row" style="align-items:end">
+            <label class="field">
+              <span class="field-label" data-i18n="rpNameLabel">Scenario name (optional)</span>
+              <input type="text" id="rp-name" maxlength="50" data-i18n-ph="rpNamePlaceholder" placeholder="e.g. Base case — 20 years at 7%">
+            </label>
+            <div class="field" style="margin-bottom:14px">
+              <button class="btn btn-primary btn-block" type="button" id="rp-save">＋ <span data-i18n="saveScenarioBtn2">Save current calculations</span></button>
+            </div>
+          </div>
+          <p class="inline-note" data-i18n="rpSaveHint">Up to 8 scenarios are kept in this browser (localStorage). Saving again with the same name replaces it.</p>
+          <div class="saved-list" id="rp-saved-list" style="margin-top:12px"></div>
+          <p class="saved-empty" id="rp-saved-empty" data-i18n="rpEmpty">No saved scenarios yet. Set your numbers in the three calculators and press “Save current calculations”, or load a quick example below.</p>
+          <div class="result-actions no-print">
+            <button class="btn btn-sm" type="button" id="rp-example-a" data-i18n="rpExampleA">＋ Load example: steady 7%</button>
+            <button class="btn btn-sm" type="button" id="rp-example-b" data-i18n="rpExampleB">＋ Load example: conservative 5%</button>
+            <button class="btn btn-sm" type="button" id="rp-example-c" data-i18n="rpExampleC">＋ Load example: high growth 9%</button>
+          </div>
+        </div>
+
+        <div class="card report-scenarios" id="rp-compare-card" style="margin-top:18px">
+          <h3 class="card-title"><span class="step-dot">3</span><span data-i18n="rpCompareTitle">Saved scenario comparison</span></h3>
+          <div class="table-wrap">
+            <table class="data-table" id="rp-compare-table">
+              <thead id="rp-compare-head"></thead>
+              <tbody id="rp-compare-body"></tbody>
+            </table>
+          </div>
+          <p class="inline-note" id="rp-compare-empty" data-i18n="rpCompareEmpty">Save at least one scenario to see the comparison table.</p>
+        </div>
+
+        <div class="card no-print" style="margin-top:18px">
+          <h3 class="card-title"><span class="step-dot">4</span><span data-i18n="rpActionsTitle">Share, copy and print</span></h3>
+          <div class="result-actions" style="margin-top:0">
+            <button class="btn" type="button" id="rp-share" data-i18n="rpShareBtn">Copy share link</button>
+            <button class="btn" type="button" id="rp-copy-text" data-i18n="rpCopyTextBtn">Copy summary text</button>
+            <button class="btn" type="button" id="rp-copy-csv" data-i18n="rpCopyCsvBtn">Copy CSV (yearly data)</button>
+            <button class="btn btn-primary" type="button" id="rp-print" data-i18n="rpPrintBtn">Print / Save as PDF (1 page)</button>
+          </div>
+          <p class="inline-note" data-i18n="rpShareHint">The share link contains your current inputs in the address itself (nothing is uploaded) — anyone who opens it gets the same numbers.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-no" data-i18n="faqNo">FAQ</p>
+          <h2 class="section-title" data-i18n="faqTitle">How the calculators work</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary data-i18n="faq1Q">How is the compound interest calculated?</summary>
+            <p data-i18n="faq1A">The balance grows at the annual return divided by the compounding periods per year (7% with monthly compounding = 0.07 ÷ 12 = 0.5833% a month), and each contribution is added at the end of the period after that growth. Contributions follow your schedule: monthly contributions are spread evenly over the compounding periods (12 ÷ periods per period), and annual contributions are added once at the year end. After the period ends, tax is applied once on total gains (nominal value − principal) at your chosen rate, and the real value divides the after-tax value by (1 + inflation)^years to show what it is worth in today's money. For example, 10,000,000 at 7% compounded monthly for 20 years becomes 10,000,000 × (1 + 0.07/12)^240 ≈ 40,387,344 before tax.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq2Q">Why does compounding frequency change the result?</summary>
+            <p data-i18n="faq2A">With the same quoted annual return, the more often interest is added, the more often you earn interest on interest. At 7% over one year, a lump sum becomes ×1.0700 compounded annually, ×1.0719 compounded quarterly and ×1.0723 compounded monthly. With monthly contributions the difference is small; with annual compounding, that year's monthly contributions wait until the year-end compounding date, which is realistic for products that credit interest once a year.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq3Q">How does the DRIP (dividend reinvestment) comparison work?</summary>
+            <p data-i18n="faq3A">Each year, the dividend is the portfolio value at the start of the year × that year's yield. The yield starts at the annual dividend yield you enter and changes every year by (1 + dividend growth) ÷ (1 + share price growth) — if dividends grow faster than the share price, the yield on the current portfolio value rises. Dividends are taxed at your chosen rate. With DRIP ON, the after-tax dividend buys more shares at the year end, so next year's dividend is calculated on a larger portfolio. With DRIP OFF, the dividend is paid out as cash and not reinvested. The difference in final portfolio value is the DRIP advantage. The target monthly dividend date is the first point when the reinvested portfolio's after-tax annual dividend ÷ 12 reaches your target.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq4Q">How is the FIRE number calculated?</summary>
+            <p data-i18n="faq4A">FIRE number = annual living expenses ÷ safe withdrawal rate. At 4% SWR and ₩2,500,000 a month (₩30,000,000 a year), the target is ₩30,000,000 ÷ 0.04 = ₩750,000,000 in today's money. Because expenses rise with inflation, the target at your retirement age is that number × (1 + inflation)^years, and it is compared with your projected assets (current assets growing at the expected return plus 12 × monthly savings added each year end). The FIRE age at your current pace is the first age where projected assets reach that age's inflation-adjusted target. If you are short at your target retirement age, the required monthly savings solves for the monthly amount that would close the gap by then: (target − current assets × (1 + r)^n) ÷ (12 × ((1 + r)^n − 1) ÷ r).</p>
+          </details>
+          <details>
+            <summary data-i18n="faq5Q">What are Lean, Regular and Fat FIRE?</summary>
+            <p data-i18n="faq5A">Lean FIRE uses a smaller budget — here 70% of your retirement expenses — and reaches independence sooner. Regular FIRE is 100% of your planned expenses. Fat FIRE is 150%, a more comfortable lifestyle with more spending room. All three keep the same withdrawal rate, so the targets are simply 0.7×, 1.0× and 1.5× your regular FIRE number, and the bars show how much of each your projected assets at retirement age cover.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq6Q">Is my data saved anywhere? Is this financial advice?</summary>
+            <p data-i18n="faq6A">All calculations run inside your browser. Your inputs, saved scenarios, currency, language and theme are kept only in this device's localStorage, and a share link puts your inputs in the URL itself — nothing is uploaded. Only anonymous page views and button-click statistics are collected by Google Analytics (G-DNGVSZ3SN9); the amounts you enter are never sent. This tool is for education and planning; it does not account for taxes other than the single rate you choose, pensions, health costs or market ups and downs, and it is not investment, tax or legal advice.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Affiliate gear -->
+    <section class="gear-section" id="gear">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-no" data-i18n="gearNo">GEAR</p>
+          <h2 class="section-title" data-i18n="gearTitle">Desk picks for tracking your money</h2>
+          <p class="section-sub" data-i18n="gearSub">Optional picks from AliExpress that pair with this calculator — a financial calculator, a ledger notebook, a laptop stand, a desk cable organizer and a budget planner.</p>
+        </div>
+        <div class="gear-grid">
+          <a class="gear-card" id="gear-1" data-affiliate="financial-calculator" href="#" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear1Cat">Financial calculator</p>
+            <p class="gear-name" data-i18n="gear1Name">Financial Calculator with Time Value of Money Keys</p>
+            <p class="gear-desc" data-i18n="gear1Desc">Check compound growth, loan payments and present value by hand with the classic N / I / PV / PMT / FV keys.</p>
+            <p class="gear-cta" data-i18n="gearCta">View on AliExpress ↗</p>
+          </a>
+          <a class="gear-card" id="gear-2" data-affiliate="ledger-notebook" href="#" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear2Cat">Ledger notebook</p>
+            <p class="gear-name" data-i18n="gear2Name">A5 Hardcover Cash Ledger &amp; Expense Notebook</p>
+            <p class="gear-desc" data-i18n="gear2Desc">Write down monthly income, savings and dividends by hand — a simple record that keeps your FIRE plan on track.</p>
+            <p class="gear-cta" data-i18n="gearCta">View on AliExpress ↗</p>
+          </a>
+          <a class="gear-card" id="gear-3" data-affiliate="laptop-stand" href="#" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear3Cat">Laptop stand</p>
+            <p class="gear-name" data-i18n="gear3Name">Adjustable Aluminum Laptop Stand (11–17 inch)</p>
+            <p class="gear-desc" data-i18n="gear3Desc">Raise your screen to eye level for long sessions reviewing your portfolio and comparing scenarios.</p>
+            <p class="gear-cta" data-i18n="gearCta">View on AliExpress ↗</p>
+          </a>
+          <a class="gear-card" id="gear-4" data-affiliate="desk-organizer" href="#" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear4Cat">Desk organizer</p>
+            <p class="gear-name" data-i18n="gear4Name">Leather Desk Pad &amp; Cable Organizer Set</p>
+            <p class="gear-desc" data-i18n="gear4Desc">A clean, tidy desk for your monthly money review — calculator, notebook and cables in one place.</p>
+            <p class="gear-cta" data-i18n="gearCta">View on AliExpress ↗</p>
+          </a>
+          <a class="gear-card" id="gear-5" data-affiliate="budget-planner" href="#" target="_blank" rel="sponsored nofollow noopener">
+            <p class="gear-cat" data-i18n="gear5Cat">Budget planner</p>
+            <p class="gear-name" data-i18n="gear5Name">Spiral-Bound Monthly Budget &amp; Savings Tracker Planner</p>
+            <p class="gear-desc" data-i18n="gear5Desc">A 12-month budget and savings tracker to turn your monthly savings number into a habit.</p>
+            <p class="gear-cta" data-i18n="gearCta">View on AliExpress ↗</p>
+          </a>
+        </div>
+        <p class="disclosure" data-i18n="disclosure">Disclosure: As an AliExpress Affiliate, we earn from qualifying purchases at no extra cost to you. 고지: 이 사이트는 알리익스프레스 제휴 프로그램에 참여하고 있으며, 자격 있는 구매가 발생하면 추가 비용 없이 수수료를 받습니다.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <p class="footer-brand" data-i18n="brand">Compound &amp; FIRE Lab</p>
+        <p class="footer-text"><span data-i18n="footerText1">Compound Interest, Dividend &amp; FIRE Lab — a free personal-finance calculator by Everyday Smart Living</span></p>
+        <p class="footer-text footer-text-blog">
+          <a href="https://blog.naver.com/come0100" target="_blank" rel="noopener">네이버 블로그</a> ·
+          <a href="https://everydaysmartliving-tips.blogspot.com" target="_blank" rel="noopener">Everyday Smart Living Blog</a> ·
+          <a href="https://www.youtube.com/@EverydaySmartLivingKorea" target="_blank" rel="noopener">YouTube · Everyday Smart Living</a>
+        </p>
+        <p class="footer-text">
+          <a href="./privacy.html" data-i18n="legalPrivacy">Privacy Policy</a> ·
+          <a href="./terms.html" data-i18n="legalTerms">Terms of Use</a> ·
+          <a href="./contact.html" data-i18n="legalContact">Contact</a>
+        </p>
+      </div>
+      <div class="footer-links footer-downloads">
+        <p class="footer-links-title" data-i18n="footerShop">Digital downloads &amp; templates</p>
+        <p class="footer-note-inline" data-i18n="footerShopNote">Printable planners, budget trackers, 4K wallpapers and video loops made by the same studio.</p>
+        <ul>
+          <li><a href="https://comealive8.gumroad.com/l/2027-minimalist-planner" target="_blank" rel="noopener" data-gumroad="2027-minimalist-planner">2027 Minimalist Planner &amp; Calendar</a> <span class="price-tag">$5.99</span></li>
+          <li><a href="https://comealive8.gumroad.com/l/2027-budget-expense-tracker-kit" target="_blank" rel="noopener" data-gumroad="2027-budget-expense-tracker-kit">2027 Minimalist Budget &amp; Expense Tracker Kit</a> <span class="price-tag">$5.99</span></li>
+          <li><a href="https://comealive8.gumroad.com/l/4k-aesthetic-wallpaper-pack" target="_blank" rel="noopener" data-gumroad="4k-aesthetic-wallpaper-pack">4K Aesthetic Wallpaper Pack (10)</a> <span class="price-tag">$4.99</span></li>
+          <li><a href="https://comealive8.gumroad.com/l/aesthetic-video-loops-pack" target="_blank" rel="noopener" data-gumroad="aesthetic-vertical-video-loops-pack">Vertical Video Loops Pack (9:16)</a> <span class="price-tag">$5.99</span></li>
+          <li><a href="https://comealive8.gumroad.com/l/race-pace-band-training-log" target="_blank" rel="noopener" data-gumroad="race-pace-band-training-log">Race Pace Band &amp; Training Log (PDF)</a> <span class="price-tag">$5.99</span></li>
+          <li><a class="store-link" href="https://comealive8.gumroad.com" target="_blank" rel="noopener" data-gumroad="store"><span data-i18n="browseStore">Browse the whole store</span> <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <p class="footer-links-title" data-i18n="footerAlso">Also from Everyday Smart Living</p>
+        <ul>
+          <li><a href="https://www.youtube.com/@EverydaySmartLivingKorea" target="_blank" rel="noopener">YouTube — Everyday Smart Living</a></li>
+          <li><a href="https://come0100-jpg.github.io/everyday-smart-tools/" target="_blank" rel="noopener">Everyday Smart Tools</a></li>
+          <li><a href="https://come0100-jpg.github.io/creator-text-tools/" target="_blank" rel="noopener">Creator Text Tools</a></li>
+          <li><a href="https://come0100-jpg.github.io/quick-file-converter/" target="_blank" rel="noopener">Quick File Converter</a></li>
+          <li><a href="https://come0100-jpg.github.io/marathon-pace-lab/" target="_blank" rel="noopener">Marathon Pace &amp; Ability Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/qr-share-kit/" target="_blank" rel="noopener">QR &amp; Share Kit</a></li>
+          <li><a href="https://come0100-jpg.github.io/global-size-unit-converter/" target="_blank" rel="noopener">Global Size &amp; Unit Converter</a></li>
+          <li><a href="https://come0100-jpg.github.io/runlog-shoe-mileage/" target="_blank" rel="noopener">RunLog: Shoe Mileage Tracker</a></li>
+          <li><a href="https://come0100-jpg.github.io/global-trip-cost-planner/" target="_blank" rel="noopener">Global Trip Cost &amp; Spot Planner</a></li>
+          <li><a href="https://come0100-jpg.github.io/kr-benefit-calculator/" target="_blank" rel="noopener">KR Benefit &amp; Allowance Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/pay-loan-lab/" target="_blank" rel="noopener">Pay &amp; Loan Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/calorie-fasting-lab/" target="_blank" rel="noopener">Daily Calorie, Fasting &amp; Hydration Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/subscription-audit-lab/" target="_blank" rel="noopener">Subscription &amp; Recurring Cost Audit Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/timezone-business-day-lab/" target="_blank" rel="noopener">Global Timezone &amp; Business Day Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/fuel-ev-commute-lab/" target="_blank" rel="noopener">Fuel, EV &amp; Commute Cost Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/rent-vs-buy-lab/" target="_blank" rel="noopener">Rent vs. Buy &amp; Housing Cost Lab</a></li>
+          <li><a href="https://come0100-jpg.github.io/air-fryer-oven-lab/" target="_blank" rel="noopener">Air Fryer, Oven &amp; Microwave Converter Lab</a></li>
+        </ul>
+      </div>
+      <p class="footer-note" data-i18n="footerNote">All calculations run inside your browser and the values you enter are never sent anywhere. Store links go to Gumroad and product links may be AliExpress affiliate links; your inputs are not shared with them. Only anonymous page-view and interaction statistics are collected by Google Analytics (G-DNGVSZ3SN9). Results are educational estimates based on the assumptions you enter — not investment, tax or legal advice, and not a guarantee of returns.</p>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copy">© <span id="year">2026</span> Everyday Smart Living</p>
+      <p class="footer-copy" data-i18n="footerTagline">Compound it, reinvest the dividends, and know your number.</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p style="text-align:center;padding:1rem;">Compound Interest, Dividend &amp; FIRE Lab needs JavaScript to calculate. Nothing you enter is sent anywhere.</p>
+  </noscript>
+
+  <script src="app.js?v=20261230a"></script>
+</body>
+</html>

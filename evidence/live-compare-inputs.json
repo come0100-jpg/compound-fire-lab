@@ -1,0 +1,1275 @@
+{
+  "compound": [
+    {
+      "input": {
+        "initial": 10000000,
+        "contrib": 0,
+        "contribFreq": "monthly",
+        "years": 20,
+        "rate": 7,
+        "comp": 12,
+        "tax": 0,
+        "infl": 0
+      },
+      "expected": {
+        "gross": 40387388.4898,
+        "principal": 10000000.0,
+        "gain": 30387388.4898,
+        "tax": 0.0,
+        "afterTax": 40387388.4898,
+        "real": 40387388.4898,
+        "rowCount": 21,
+        "lastRowGross": 40387388.4898,
+        "lastRowAfterTax": 40387388.4898,
+        "lastRowReal": 40387388.4898
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "contrib": 0,
+        "contribFreq": "monthly",
+        "years": 20,
+        "rate": 7,
+        "comp": 4,
+        "tax": 0,
+        "infl": 0
+      },
+      "expected": {
+        "gross": 40063919.2425,
+        "principal": 10000000.0,
+        "gain": 30063919.2425,
+        "tax": 0.0,
+        "afterTax": 40063919.2425,
+        "real": 40063919.2425,
+        "rowCount": 21,
+        "lastRowGross": 40063919.2425,
+        "lastRowAfterTax": 40063919.2425,
+        "lastRowReal": 40063919.2425
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "contrib": 0,
+        "contribFreq": "monthly",
+        "years": 20,
+        "rate": 7,
+        "comp": 1,
+        "tax": 0,
+        "infl": 0
+      },
+      "expected": {
+        "gross": 38696844.6249,
+        "principal": 10000000.0,
+        "gain": 28696844.6249,
+        "tax": 0.0,
+        "afterTax": 38696844.6249,
+        "real": 38696844.6249,
+        "rowCount": 21,
+        "lastRowGross": 38696844.6249,
+        "lastRowAfterTax": 38696844.6249,
+        "lastRowReal": 38696844.6249
+      }
+    },
+    {
+      "input": {
+        "initial": 0,
+        "contrib": 500000,
+        "contribFreq": "monthly",
+        "years": 20,
+        "rate": 7,
+        "comp": 12,
+        "tax": 0,
+        "infl": 0
+      },
+      "expected": {
+        "gross": 260463329.9128,
+        "principal": 120000000.0,
+        "gain": 140463329.9128,
+        "tax": 0.0,
+        "afterTax": 260463329.9128,
+        "real": 260463329.9128,
+        "rowCount": 21,
+        "lastRowGross": 260463329.9128,
+        "lastRowAfterTax": 260463329.9128,
+        "lastRowReal": 260463329.9128
+      }
+    },
+    {
+      "input": {
+        "initial": 0,
+        "contrib": 1000000,
+        "contribFreq": "annual",
+        "years": 10,
+        "rate": 5,
+        "comp": 1,
+        "tax": 0,
+        "infl": 0
+      },
+      "expected": {
+        "gross": 12577892.5355,
+        "principal": 10000000.0,
+        "gain": 2577892.5355,
+        "tax": 0.0,
+        "afterTax": 12577892.5355,
+        "real": 12577892.5355,
+        "rowCount": 11,
+        "lastRowGross": 12577892.5355,
+        "lastRowAfterTax": 12577892.5355,
+        "lastRowReal": 12577892.5355
+      }
+    },
+    {
+      "input": {
+        "initial": 0,
+        "contrib": 1000000,
+        "contribFreq": "annual",
+        "years": 10,
+        "rate": 5,
+        "comp": 4,
+        "tax": 0,
+        "infl": 0
+      },
+      "expected": {
+        "gross": 12633530.4166,
+        "principal": 10000000.0,
+        "gain": 2633530.4166,
+        "tax": 0.0,
+        "afterTax": 12633530.4166,
+        "real": 12633530.4166,
+        "rowCount": 11,
+        "lastRowGross": 12633530.4166,
+        "lastRowAfterTax": 12633530.4166,
+        "lastRowReal": 12633530.4166
+      }
+    },
+    {
+      "input": {
+        "initial": 0,
+        "contrib": 500000,
+        "contribFreq": "monthly",
+        "years": 10,
+        "rate": 6,
+        "comp": 4,
+        "tax": 0,
+        "infl": 0
+      },
+      "expected": {
+        "gross": 81401840.8669,
+        "principal": 60000000.0,
+        "gain": 21401840.8669,
+        "tax": 0.0,
+        "afterTax": 81401840.8669,
+        "real": 81401840.8669,
+        "rowCount": 11,
+        "lastRowGross": 81401840.8669,
+        "lastRowAfterTax": 81401840.8669,
+        "lastRowReal": 81401840.8669
+      }
+    },
+    {
+      "input": {
+        "initial": 0,
+        "contrib": 500000,
+        "contribFreq": "monthly",
+        "years": 10,
+        "rate": 5,
+        "comp": 1,
+        "tax": 0,
+        "infl": 0
+      },
+      "expected": {
+        "gross": 75467355.2133,
+        "principal": 60000000.0,
+        "gain": 15467355.2133,
+        "tax": 0.0,
+        "afterTax": 75467355.2133,
+        "real": 75467355.2133,
+        "rowCount": 11,
+        "lastRowGross": 75467355.2133,
+        "lastRowAfterTax": 75467355.2133,
+        "lastRowReal": 75467355.2133
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "contrib": 500000,
+        "contribFreq": "monthly",
+        "years": 20,
+        "rate": 7,
+        "comp": 12,
+        "tax": 15.4,
+        "infl": 2.5
+      },
+      "expected": {
+        "gross": 300850718.4026,
+        "principal": 130000000.0,
+        "gain": 170850718.4026,
+        "tax": 26311010.634,
+        "afterTax": 274539707.7686,
+        "real": 167543606.3121,
+        "rowCount": 21,
+        "lastRowGross": 300850718.4026,
+        "lastRowAfterTax": 274539707.7686,
+        "lastRowReal": 167543606.3121
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "contrib": 500000,
+        "contribFreq": "monthly",
+        "years": 20,
+        "rate": 7,
+        "comp": 12,
+        "tax": 15,
+        "infl": 2.5
+      },
+      "expected": {
+        "gross": 300850718.4026,
+        "principal": 130000000.0,
+        "gain": 170850718.4026,
+        "tax": 25627607.7604,
+        "afterTax": 275223110.6422,
+        "real": 167960667.2282,
+        "rowCount": 21,
+        "lastRowGross": 300850718.4026,
+        "lastRowAfterTax": 275223110.6422,
+        "lastRowReal": 167960667.2282
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "contrib": 500000,
+        "contribFreq": "monthly",
+        "years": 20,
+        "rate": 7,
+        "comp": 4,
+        "tax": 15.4,
+        "infl": 2.5
+      },
+      "expected": {
+        "gross": 297754655.6067,
+        "principal": 130000000.0,
+        "gain": 167754655.6067,
+        "tax": 25834216.9634,
+        "afterTax": 271920438.6433,
+        "real": 165945142.4734,
+        "rowCount": 21,
+        "lastRowGross": 297754655.6067,
+        "lastRowAfterTax": 271920438.6433,
+        "lastRowReal": 165945142.4734
+      }
+    },
+    {
+      "input": {
+        "initial": 5000000,
+        "contrib": 300000,
+        "contribFreq": "monthly",
+        "years": 5,
+        "rate": 0,
+        "comp": 12,
+        "tax": 15.4,
+        "infl": 2.5
+      },
+      "expected": {
+        "gross": 23000000.0,
+        "principal": 23000000.0,
+        "gain": 0.0,
+        "tax": 0.0,
+        "afterTax": 23000000.0,
+        "real": 20328648.615,
+        "rowCount": 6,
+        "lastRowGross": 23000000.0,
+        "lastRowAfterTax": 23000000.0,
+        "lastRowReal": 20328648.615
+      }
+    },
+    {
+      "input": {
+        "initial": 0,
+        "contrib": 0,
+        "contribFreq": "monthly",
+        "years": 20,
+        "rate": 7,
+        "comp": 12,
+        "tax": 15.4,
+        "infl": 2.5
+      },
+      "expected": {
+        "gross": 0.0,
+        "principal": 0.0,
+        "gain": 0.0,
+        "tax": 0.0,
+        "afterTax": 0.0,
+        "real": 0.0,
+        "rowCount": 21,
+        "lastRowGross": 0.0,
+        "lastRowAfterTax": 0.0,
+        "lastRowReal": 0.0
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "contrib": 1200000,
+        "contribFreq": "annual",
+        "years": 15,
+        "rate": 8,
+        "comp": 1,
+        "tax": 15.4,
+        "infl": 3
+      },
+      "expected": {
+        "gross": 64304227.855,
+        "principal": 28000000.0,
+        "gain": 36304227.855,
+        "tax": 5590851.0897,
+        "afterTax": 58713376.7653,
+        "real": 37685882.3488,
+        "rowCount": 16,
+        "lastRowGross": 64304227.855,
+        "lastRowAfterTax": 58713376.7653,
+        "lastRowReal": 37685882.3488
+      }
+    },
+    {
+      "input": {
+        "initial": 2000000,
+        "contrib": 200000,
+        "contribFreq": "monthly",
+        "years": 1,
+        "rate": 1,
+        "comp": 12,
+        "tax": 0,
+        "infl": 0
+      },
+      "expected": {
+        "gross": 4431122.5347,
+        "principal": 4400000.0,
+        "gain": 31122.5347,
+        "tax": 0.0,
+        "afterTax": 4431122.5347,
+        "real": 4431122.5347,
+        "rowCount": 2,
+        "lastRowGross": 4431122.5347,
+        "lastRowAfterTax": 4431122.5347,
+        "lastRowReal": 4431122.5347
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "contrib": 0,
+        "contribFreq": "monthly",
+        "years": 10,
+        "rate": 7,
+        "comp": 12,
+        "tax": 60,
+        "infl": 0
+      },
+      "expected": {
+        "gross": 20096613.767,
+        "principal": 10000000.0,
+        "gain": 10096613.767,
+        "tax": 6057968.2602,
+        "afterTax": 14038645.5068,
+        "real": 14038645.5068,
+        "rowCount": 11,
+        "lastRowGross": 20096613.767,
+        "lastRowAfterTax": 14038645.5068,
+        "lastRowReal": 14038645.5068
+      }
+    },
+    {
+      "input": {
+        "initial": 10000,
+        "contrib": 500,
+        "contribFreq": "monthly",
+        "years": 30,
+        "rate": 7,
+        "comp": 12,
+        "tax": 15,
+        "infl": 2.5
+      },
+      "expected": {
+        "gross": 691150.4726,
+        "principal": 190000.0,
+        "gain": 501150.4726,
+        "tax": 75172.5709,
+        "afterTax": 615977.9017,
+        "real": 293662.9589,
+        "rowCount": 31,
+        "lastRowGross": 691150.4726,
+        "lastRowAfterTax": 615977.9017,
+        "lastRowReal": 293662.9589
+      }
+    },
+    {
+      "input": {
+        "initial": 0,
+        "contrib": 1000,
+        "contribFreq": "monthly",
+        "years": 40,
+        "rate": 9,
+        "comp": 12,
+        "tax": 15,
+        "infl": 3
+      },
+      "expected": {
+        "gross": 4681320.2725,
+        "principal": 480000.0,
+        "gain": 4201320.2725,
+        "tax": 630198.0409,
+        "afterTax": 4051122.2317,
+        "real": 1241899.2329,
+        "rowCount": 41,
+        "lastRowGross": 4681320.2725,
+        "lastRowAfterTax": 4051122.2317,
+        "lastRowReal": 1241899.2329
+      }
+    }
+  ],
+  "dividend": [
+    {
+      "input": {
+        "initial": 10000000,
+        "monthly": 0,
+        "years": 10,
+        "yieldPct": 4,
+        "divGrowth": 0,
+        "priceGrowth": 0,
+        "tax": 0,
+        "target": 0
+      },
+      "expected": {
+        "finalNet": 569324.725,
+        "finalMonthly": 47443.7271,
+        "finalGross": 569324.725,
+        "finalYieldPct": 4.0,
+        "onValue": 14802442.8492,
+        "offValue": 10000000.0,
+        "dripDiff": 4802442.8492,
+        "cumNet": 4802442.8492,
+        "cashCum": 4000000.0,
+        "achieve": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "monthly": 0,
+        "years": 10,
+        "yieldPct": 4,
+        "divGrowth": 0,
+        "priceGrowth": 0,
+        "tax": 15.4,
+        "target": 0
+      },
+      "expected": {
+        "finalNet": 456573.1165,
+        "finalMonthly": 38047.7597,
+        "finalGross": 539684.5349,
+        "finalYieldPct": 4.0,
+        "onValue": 13948686.489,
+        "offValue": 10000000.0,
+        "dripDiff": 3948686.489,
+        "cumNet": 3948686.489,
+        "cashCum": 3384000.0,
+        "achieve": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "monthly": 500000,
+        "years": 20,
+        "yieldPct": 3.5,
+        "divGrowth": 5,
+        "priceGrowth": 5,
+        "tax": 15.4,
+        "target": 1000000
+      },
+      "expected": {
+        "finalNet": 8602689.7803,
+        "finalMonthly": 716890.815,
+        "finalGross": 10168664.0429,
+        "finalYieldPct": 3.5,
+        "onValue": 319662611.0681,
+        "offValue": 224928701.6688,
+        "dripDiff": 94733909.3993,
+        "cumNet": 70542769.925,
+        "cashCum": 56216777.1282,
+        "achieve": {
+          "status": "ok",
+          "years": 23.551239,
+          "yearIndex": 24,
+          "monthly": 1040588.5516
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "monthly": 500000,
+        "years": 20,
+        "yieldPct": 3.5,
+        "divGrowth": 5,
+        "priceGrowth": 3,
+        "tax": 15.4,
+        "target": 1000000
+      },
+      "expected": {
+        "finalNet": 10728225.9445,
+        "finalMonthly": 894018.8287,
+        "finalGross": 12681118.1377,
+        "finalYieldPct": 5.043795,
+        "onValue": 275690986.4252,
+        "offValue": 179283359.2806,
+        "dripDiff": 96407627.1446,
+        "cumNet": 81822855.5247,
+        "cashCum": 62550067.9066,
+        "achieve": {
+          "status": "ok",
+          "years": 21.00551,
+          "yearIndex": 22,
+          "monthly": 1115813.2963
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "monthly": 0,
+        "years": 10,
+        "yieldPct": 4,
+        "divGrowth": 0,
+        "priceGrowth": 0,
+        "tax": 0,
+        "target": 50000
+      },
+      "expected": {
+        "finalNet": 569324.725,
+        "finalMonthly": 47443.7271,
+        "finalGross": 569324.725,
+        "finalYieldPct": 4.0,
+        "onValue": 14802442.8492,
+        "offValue": 10000000.0,
+        "dripDiff": 4802442.8492,
+        "cumNet": 4802442.8492,
+        "cashCum": 4000000.0,
+        "achieve": {
+          "status": "ok",
+          "years": 11.333656,
+          "yearIndex": 12,
+          "monthly": 51315.1352
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 100000000,
+        "monthly": 0,
+        "years": 10,
+        "yieldPct": 4,
+        "divGrowth": 0,
+        "priceGrowth": 0,
+        "tax": 0,
+        "target": 100000
+      },
+      "expected": {
+        "finalNet": 5693247.2497,
+        "finalMonthly": 474437.2708,
+        "finalGross": 5693247.2497,
+        "finalYieldPct": 4.0,
+        "onValue": 148024428.4918,
+        "offValue": 100000000.0,
+        "dripDiff": 48024428.4918,
+        "cumNet": 48024428.4918,
+        "cashCum": 40000000.0,
+        "achieve": {
+          "status": "ok",
+          "years": 0.3,
+          "yearIndex": 1,
+          "monthly": 333333.3333
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "monthly": 0,
+        "years": 20,
+        "yieldPct": 4,
+        "divGrowth": 0,
+        "priceGrowth": 0,
+        "tax": 15.4,
+        "target": 1000000000
+      },
+      "expected": {
+        "finalNet": 636859.5262,
+        "finalMonthly": 53071.6272,
+        "finalGross": 752789.038,
+        "finalYieldPct": 4.0,
+        "onValue": 19456585.4769,
+        "offValue": 10000000.0,
+        "dripDiff": 9456585.4769,
+        "cumNet": 9456585.4769,
+        "cashCum": 6768000.0,
+        "achieve": {
+          "status": "none",
+          "lastMonthly": 200907.2717
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "monthly": 0,
+        "years": 10,
+        "yieldPct": 0,
+        "divGrowth": 0,
+        "priceGrowth": 5,
+        "tax": 15.4,
+        "target": 1000000
+      },
+      "expected": {
+        "finalNet": 0.0,
+        "finalMonthly": 0.0,
+        "finalGross": 0.0,
+        "finalYieldPct": 0.0,
+        "onValue": 16288946.2678,
+        "offValue": 16288946.2678,
+        "dripDiff": 0.0,
+        "cumNet": 0.0,
+        "cashCum": 0.0,
+        "achieve": {
+          "status": "none",
+          "lastMonthly": 0.0
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "monthly": 0,
+        "years": 5,
+        "yieldPct": 4,
+        "divGrowth": 0,
+        "priceGrowth": -20,
+        "tax": 0,
+        "target": 0
+      },
+      "expected": {
+        "finalNet": 528097.0001,
+        "finalMonthly": 44008.0833,
+        "finalGross": 528097.0001,
+        "finalYieldPct": 9.765625,
+        "onValue": 4854267.6251,
+        "offValue": 3276800.0,
+        "dripDiff": 1577467.6251,
+        "cumNet": 2275460.2814,
+        "cashCum": 2000000.0,
+        "achieve": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 1000000,
+        "monthly": 0,
+        "years": 1,
+        "yieldPct": 5,
+        "divGrowth": -20,
+        "priceGrowth": -20,
+        "tax": 0,
+        "target": 0
+      },
+      "expected": {
+        "finalNet": 50000.0,
+        "finalMonthly": 4166.6667,
+        "finalGross": 50000.0,
+        "finalYieldPct": 5.0,
+        "onValue": 850000.0,
+        "offValue": 800000.0,
+        "dripDiff": 50000.0,
+        "cumNet": 50000.0,
+        "cashCum": 50000.0,
+        "achieve": {
+          "status": "none"
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 10000000,
+        "monthly": 200000,
+        "years": 15,
+        "yieldPct": 3,
+        "divGrowth": 2,
+        "priceGrowth": 4,
+        "tax": 15.4,
+        "target": 500000
+      },
+      "expected": {
+        "finalNet": 1437010.7516,
+        "finalMonthly": 119750.896,
+        "finalGross": 1698594.269,
+        "finalYieldPct": 2.285898,
+        "onValue": 81116827.6727,
+        "offValue": 66066045.3855,
+        "dripDiff": 15050782.2872,
+        "cumNet": 12192956.2701,
+        "cashCum": 10714305.9443,
+        "achieve": {
+          "status": "ok",
+          "years": 45.934088,
+          "yearIndex": 46,
+          "monthly": 501115.9532
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 10000,
+        "monthly": 500,
+        "years": 30,
+        "yieldPct": 3,
+        "divGrowth": 6,
+        "priceGrowth": 6,
+        "tax": 15,
+        "target": 1000
+      },
+      "expected": {
+        "finalNet": 20282.7725,
+        "finalMonthly": 1690.231,
+        "finalGross": 23862.0853,
+        "finalYieldPct": 3.0,
+        "onValue": 869409.7848,
+        "offValue": 531784.029,
+        "dripDiff": 337625.7557,
+        "cumNet": 202630.9884,
+        "cashCum": 145258.2123,
+        "achieve": {
+          "status": "ok",
+          "years": 24.258114,
+          "yearIndex": 25,
+          "monthly": 1071.3164
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 10000,
+        "monthly": 0,
+        "years": 25,
+        "yieldPct": 2.5,
+        "divGrowth": 7,
+        "priceGrowth": 5,
+        "tax": 15,
+        "target": 1000
+      },
+      "expected": {
+        "finalNet": 1965.7197,
+        "finalMonthly": 163.81,
+        "finalGross": 2312.6115,
+        "finalYieldPct": 3.931946,
+        "onValue": 63722.4759,
+        "offValue": 33863.5494,
+        "dripDiff": 29858.9265,
+        "cumNet": 19625.6047,
+        "cashCum": 13440.4205,
+        "achieve": {
+          "status": "ok",
+          "years": 42.335109,
+          "yearIndex": 43,
+          "monthly": 1074.8192
+        }
+      }
+    },
+    {
+      "input": {
+        "initial": 5000000,
+        "monthly": 0,
+        "years": 20,
+        "yieldPct": 6,
+        "divGrowth": 0,
+        "priceGrowth": 0,
+        "tax": 0,
+        "target": 0
+      },
+      "expected": {
+        "finalNet": 907679.8506,
+        "finalMonthly": 75639.9876,
+        "finalGross": 907679.8506,
+        "finalYieldPct": 6.0,
+        "onValue": 16035677.3611,
+        "offValue": 5000000.0,
+        "dripDiff": 11035677.3611,
+        "cumNet": 11035677.3611,
+        "cashCum": 6000000.0,
+        "achieve": {
+          "status": "none"
+        }
+      }
+    }
+  ],
+  "fire": [
+    {
+      "input": {
+        "age": 35,
+        "retire": 55,
+        "assets": 30000000,
+        "monthly": 1000000,
+        "rate": 7,
+        "infl": 2.5,
+        "expense": 2500000,
+        "swr": 4
+      },
+      "expected": {
+        "age": 35,
+        "retire": 55,
+        "n": 20,
+        "targetToday": 750000000.0,
+        "targetNom": 1228962330.2178,
+        "projected": 608036441.7294,
+        "realAt": 371066972.5867,
+        "surplus": -620925888.4884,
+        "fireYears": 33,
+        "fireAge": 68,
+        "neededMonthly": 2262183.2575,
+        "extraMonthly": 1262183.2575,
+        "lean": 860273631.1525,
+        "regular": 1228962330.2178,
+        "fat": 1843443495.3267,
+        "covRegular": 0.494756,
+        "withdrawNom": 2026788.1391,
+        "withdrawReal": 1236889.9086
+      }
+    },
+    {
+      "input": {
+        "age": 35,
+        "retire": 55,
+        "assets": 30000000,
+        "monthly": 1000000,
+        "rate": 7,
+        "infl": 2.5,
+        "expense": 2500000,
+        "swr": 3.5
+      },
+      "expected": {
+        "age": 35,
+        "retire": 55,
+        "n": 20,
+        "targetToday": 857142857.1429,
+        "targetNom": 1404528377.3918,
+        "projected": 608036441.7294,
+        "realAt": 371066972.5867,
+        "surplus": -796491935.6624,
+        "fireYears": 36,
+        "fireAge": 71,
+        "neededMonthly": 2619064.0535,
+        "extraMonthly": 1619064.0535,
+        "lean": 983169864.1742,
+        "regular": 1404528377.3918,
+        "fat": 2106792566.0876,
+        "covRegular": 0.432911,
+        "withdrawNom": 1773439.6217,
+        "withdrawReal": 1082278.67
+      }
+    },
+    {
+      "input": {
+        "age": 35,
+        "retire": 55,
+        "assets": 30000000,
+        "monthly": 1000000,
+        "rate": 7,
+        "infl": 2.5,
+        "expense": 2500000,
+        "swr": 3
+      },
+      "expected": {
+        "age": 35,
+        "retire": 55,
+        "n": 20,
+        "targetToday": 1000000000.0,
+        "targetNom": 1638616440.2904,
+        "projected": 608036441.7294,
+        "realAt": 371066972.5867,
+        "surplus": -1030579998.561,
+        "fireYears": 39,
+        "fireAge": 74,
+        "neededMonthly": 3094905.1148,
+        "extraMonthly": 2094905.1148,
+        "lean": 1147031508.2033,
+        "regular": 1638616440.2904,
+        "fat": 2457924660.4356,
+        "covRegular": 0.371067,
+        "withdrawNom": 1520091.1043,
+        "withdrawReal": 927667.4315
+      }
+    },
+    {
+      "input": {
+        "age": 35,
+        "retire": 55,
+        "assets": 30000000,
+        "monthly": 300000,
+        "rate": 5,
+        "infl": 2.5,
+        "expense": 3000000,
+        "swr": 4
+      },
+      "expected": {
+        "age": 35,
+        "retire": 55,
+        "n": 20,
+        "targetToday": 900000000.0,
+        "targetNom": 1474754796.2614,
+        "projected": 198636365.9247,
+        "realAt": 121222002.3189,
+        "surplus": -1276118430.3366,
+        "fireYears": null,
+        "fireAge": null,
+        "neededMonthly": 3516093.5746,
+        "extraMonthly": 3216093.5746,
+        "lean": 1032328357.3829,
+        "regular": 1474754796.2614,
+        "fat": 2212132194.392,
+        "covRegular": 0.134691,
+        "withdrawNom": 662121.2197,
+        "withdrawReal": 404073.3411
+      }
+    },
+    {
+      "input": {
+        "age": 40,
+        "retire": 60,
+        "assets": 10000000,
+        "monthly": 500000,
+        "rate": 0,
+        "infl": 0,
+        "expense": 2000000,
+        "swr": 4
+      },
+      "expected": {
+        "age": 40,
+        "retire": 60,
+        "n": 20,
+        "targetToday": 600000000.0,
+        "targetNom": 600000000.0,
+        "projected": 130000000.0,
+        "realAt": 130000000.0,
+        "surplus": -470000000.0,
+        "fireYears": null,
+        "fireAge": null,
+        "neededMonthly": 2458333.3333,
+        "extraMonthly": 1958333.3333,
+        "lean": 420000000.0,
+        "regular": 600000000.0,
+        "fat": 900000000.0,
+        "covRegular": 0.216667,
+        "withdrawNom": 433333.3333,
+        "withdrawReal": 433333.3333
+      }
+    },
+    {
+      "input": {
+        "age": 30,
+        "retire": 60,
+        "assets": 0,
+        "monthly": 1000000,
+        "rate": 0,
+        "infl": 0,
+        "expense": 1000000,
+        "swr": 4
+      },
+      "expected": {
+        "age": 30,
+        "retire": 60,
+        "n": 30,
+        "targetToday": 300000000.0,
+        "targetNom": 300000000.0,
+        "projected": 360000000.0,
+        "realAt": 360000000.0,
+        "surplus": 60000000.0,
+        "fireYears": 25,
+        "fireAge": 55,
+        "neededMonthly": 833333.3333,
+        "extraMonthly": 0.0,
+        "lean": 210000000.0,
+        "regular": 300000000.0,
+        "fat": 450000000.0,
+        "covRegular": 1.2,
+        "withdrawNom": 1200000.0,
+        "withdrawReal": 1200000.0
+      }
+    },
+    {
+      "input": {
+        "age": 50,
+        "retire": 60,
+        "assets": 1000000000,
+        "monthly": 0,
+        "rate": 7,
+        "infl": 2.5,
+        "expense": 2500000,
+        "swr": 4
+      },
+      "expected": {
+        "age": 50,
+        "retire": 60,
+        "n": 10,
+        "targetToday": 750000000.0,
+        "targetNom": 960063408.1473,
+        "projected": 1967151357.2896,
+        "realAt": 1536735496.2672,
+        "surplus": 1007087949.1423,
+        "fireYears": 0,
+        "fireAge": 50,
+        "neededMonthly": 0.0,
+        "extraMonthly": 0.0,
+        "lean": 672044385.7031,
+        "regular": 960063408.1473,
+        "fat": 1440095112.2209,
+        "covRegular": 2.048981,
+        "withdrawNom": 6557171.191,
+        "withdrawReal": 5122451.6542
+      }
+    },
+    {
+      "input": {
+        "age": 25,
+        "retire": 60,
+        "assets": 0,
+        "monthly": 0,
+        "rate": 0,
+        "infl": 2.5,
+        "expense": 1000000,
+        "swr": 4
+      },
+      "expected": {
+        "age": 25,
+        "retire": 60,
+        "n": 35,
+        "targetToday": 300000000.0,
+        "targetNom": 711961555.8199,
+        "projected": 0.0,
+        "realAt": 0.0,
+        "surplus": -711961555.8199,
+        "fireYears": null,
+        "fireAge": null,
+        "neededMonthly": 1695146.5615,
+        "extraMonthly": 1695146.5615,
+        "lean": 498373089.0739,
+        "regular": 711961555.8199,
+        "fat": 1067942333.7298,
+        "covRegular": 0.0,
+        "withdrawNom": 0.0,
+        "withdrawReal": 0.0
+      }
+    },
+    {
+      "input": {
+        "age": 35,
+        "retire": 55,
+        "assets": 0,
+        "monthly": 0,
+        "rate": 7,
+        "infl": 2.5,
+        "expense": 0,
+        "swr": 4
+      },
+      "expected": {
+        "age": 35,
+        "retire": 55,
+        "n": 20,
+        "targetToday": 0.0,
+        "targetNom": 0.0,
+        "projected": 0.0,
+        "realAt": 0.0,
+        "surplus": 0.0,
+        "fireYears": 0,
+        "fireAge": 35,
+        "neededMonthly": 0.0,
+        "extraMonthly": 0.0,
+        "lean": 0.0,
+        "regular": 0.0,
+        "fat": 0.0,
+        "covRegular": 1.0,
+        "withdrawNom": 0.0,
+        "withdrawReal": 0.0
+      }
+    },
+    {
+      "input": {
+        "age": 35,
+        "retire": 30,
+        "assets": 10000000,
+        "monthly": 500000,
+        "rate": 6,
+        "infl": 2,
+        "expense": 2000000,
+        "swr": 4
+      },
+      "expected": {
+        "age": 35,
+        "retire": 36,
+        "n": 1,
+        "targetToday": 600000000.0,
+        "targetNom": 612000000.0,
+        "projected": 16600000.0,
+        "realAt": 16274509.8039,
+        "surplus": -595400000.0,
+        "fireYears": 46,
+        "fireAge": 81,
+        "neededMonthly": 50116666.6667,
+        "extraMonthly": 49616666.6667,
+        "lean": 428400000.0,
+        "regular": 612000000.0,
+        "fat": 918000000.0,
+        "covRegular": 0.027124,
+        "withdrawNom": 55333.3333,
+        "withdrawReal": 54248.366
+      }
+    },
+    {
+      "input": {
+        "age": 10,
+        "retire": 99,
+        "assets": 5000000,
+        "monthly": 400000,
+        "rate": 8,
+        "infl": 1.5,
+        "expense": 1800000,
+        "swr": 5
+      },
+      "expected": {
+        "age": 15,
+        "retire": 95,
+        "n": 80,
+        "targetToday": 432000000.0,
+        "targetNom": 1421566323.9796,
+        "projected": 30617064227.2198,
+        "realAt": 9304224166.7149,
+        "surplus": 29195497903.2402,
+        "fireYears": 32,
+        "fireAge": 47,
+        "neededMonthly": 0.0,
+        "extraMonthly": 0.0,
+        "lean": 995096426.7857,
+        "regular": 1421566323.9796,
+        "fat": 2132349485.9694,
+        "covRegular": 21.537556,
+        "withdrawNom": 127571100.9467,
+        "withdrawReal": 38767600.6946
+      }
+    },
+    {
+      "input": {
+        "age": 28,
+        "retire": 50,
+        "assets": 15000000,
+        "monthly": 800000,
+        "rate": 9,
+        "infl": 3,
+        "expense": 2200000,
+        "swr": 3.25
+      },
+      "expected": {
+        "age": 28,
+        "retire": 50,
+        "n": 22,
+        "targetToday": 812307692.3077,
+        "targetNom": 1556465538.2746,
+        "projected": 703463052.7057,
+        "realAt": 367132091.8551,
+        "surplus": -853002485.5689,
+        "fireYears": 35,
+        "fireAge": 63,
+        "neededMonthly": 1930583.21,
+        "extraMonthly": 1130583.21,
+        "lean": 1089525876.7922,
+        "regular": 1556465538.2746,
+        "fat": 2334698307.4119,
+        "covRegular": 0.451962,
+        "withdrawNom": 1905212.4344,
+        "withdrawReal": 994316.0821
+      }
+    },
+    {
+      "input": {
+        "age": 45,
+        "retire": 65,
+        "assets": 200000000,
+        "monthly": 1500000,
+        "rate": 5,
+        "infl": 2,
+        "expense": 3500000,
+        "swr": 4
+      },
+      "expected": {
+        "age": 45,
+        "retire": 65,
+        "n": 20,
+        "targetToday": 1050000000.0,
+        "targetNom": 1560244765.7773,
+        "projected": 1125846714.8809,
+        "realAt": 757662564.5887,
+        "surplus": -434398050.8964,
+        "fireYears": 28,
+        "fireAge": 73,
+        "neededMonthly": 2594776.7441,
+        "extraMonthly": 1094776.7441,
+        "lean": 1092171336.0441,
+        "regular": 1560244765.7773,
+        "fat": 2340367148.6659,
+        "covRegular": 0.721583,
+        "withdrawNom": 3752822.3829,
+        "withdrawReal": 2525541.882
+      }
+    },
+    {
+      "input": {
+        "age": 35,
+        "retire": 55,
+        "assets": 30000000,
+        "monthly": 1000000,
+        "rate": 7,
+        "infl": 2.5,
+        "expense": 2500000,
+        "swr": 12
+      },
+      "expected": {
+        "age": 35,
+        "retire": 55,
+        "n": 20,
+        "targetToday": 250000000.0,
+        "targetNom": 409654110.0726,
+        "projected": 608036441.7294,
+        "realAt": 371066972.5867,
+        "surplus": 198382331.6568,
+        "fireYears": 15,
+        "fireAge": 50,
+        "neededMonthly": 596739.5429,
+        "extraMonthly": 0.0,
+        "lean": 286757877.0508,
+        "regular": 409654110.0726,
+        "fat": 614481165.1089,
+        "covRegular": 1.484268,
+        "withdrawNom": 6080364.4173,
+        "withdrawReal": 3710669.7259
+      }
+    }
+  ]
+}

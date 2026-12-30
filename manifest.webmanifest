@@ -1,0 +1,39 @@
+{
+  "name": "Compound Interest, Dividend & FIRE Lab — Compound Growth, DRIP Dividend & FIRE Calculator",
+  "short_name": "Compound & FIRE Lab",
+  "description": "Compound interest with tax and inflation, dividend reinvestment (DRIP) ON vs OFF with target monthly dividend date, and FIRE number with safe withdrawal rate (Lean / Regular / Fat FIRE). Works offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "en",
+  "dir": "ltr",
+  "theme_color": "#0f766e",
+  "background_color": "#fbf9f4",
+  "categories": [
+    "finance",
+    "utilities",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

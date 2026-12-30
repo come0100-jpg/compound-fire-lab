@@ -1,0 +1,740 @@
+{
+  "generatedFor": "compound-fire-lab",
+  "checksTotal": 141,
+  "checksPassed": 141,
+  "checksFailed": 0,
+  "failures": [],
+  "results": [
+    {
+      "name": "cf.lump.monthly.20y.gross",
+      "pass": true,
+      "detail": "got=40387388.489821926 expected=40387388.489821866"
+    },
+    {
+      "name": "cf.lump.monthly.20y.gross_numeric",
+      "pass": true,
+      "detail": "got=40387388.489821926 expected=40387388.49"
+    },
+    {
+      "name": "cf.lump.monthly.20y.afterTax_no_tax",
+      "pass": true,
+      "detail": "got=40387388.489821926 expected=40387388.489821866"
+    },
+    {
+      "name": "cf.lump.monthly.rows_len",
+      "pass": true,
+      "detail": "got=21 expected=21"
+    },
+    {
+      "name": "cf.lump.monthly.row0",
+      "pass": true,
+      "detail": "got=10000000.0 expected=10000000"
+    },
+    {
+      "name": "cf.lump.annual.20y.gross",
+      "pass": true,
+      "detail": "got=38696844.62486184 expected=38696844.62486184"
+    },
+    {
+      "name": "cf.lump.annual.20y.gross_numeric",
+      "pass": true,
+      "detail": "got=38696844.62486184 expected=38696844.62"
+    },
+    {
+      "name": "cf.lump.quarterly.20y.gross",
+      "pass": true,
+      "detail": "got=40063919.24249398 expected=40063919.24249399"
+    },
+    {
+      "name": "cf.lump.quarterly.20y.gross_numeric",
+      "pass": true,
+      "detail": "got=40063919.24249398 expected=40063919.24"
+    },
+    {
+      "name": "cf.order.monthly_gt_quarterly_gt_annual",
+      "pass": true,
+      "detail": "40387388.489821926 40063919.24249398 38696844.62486184"
+    },
+    {
+      "name": "cf.annuity.monthly.20y",
+      "pass": true,
+      "detail": "got=260463329.91275796 expected=260463329.9127588"
+    },
+    {
+      "name": "cf.annuity.monthly.20y.principal",
+      "pass": true,
+      "detail": "got=120000000.0 expected=120000000"
+    },
+    {
+      "name": "cf.annuity.monthly.gain",
+      "pass": true,
+      "detail": "got=140463329.91275796 expected=140463329.9127588"
+    },
+    {
+      "name": "cf.annuity.annual.10y",
+      "pass": true,
+      "detail": "got=12577892.53554883 expected=12577892.53554884"
+    },
+    {
+      "name": "cf.annuity.annual_quarterly.10y",
+      "pass": true,
+      "detail": "got=12633530.416585656 expected=12633530.416585654"
+    },
+    {
+      "name": "cf.annuity.monthly_quarterly.10y",
+      "pass": true,
+      "detail": "got=81401840.866895 expected=81401840.86689447"
+    },
+    {
+      "name": "cf.annuity.monthly_quarterly.principal",
+      "pass": true,
+      "detail": "got=60000000.0 expected=60000000"
+    },
+    {
+      "name": "cf.annuity.monthly_annual.10y",
+      "pass": true,
+      "detail": "got=75467355.21329297 expected=75467355.21329303"
+    },
+    {
+      "name": "cf.kr.gross",
+      "pass": true,
+      "detail": "got=300850718.4025796 expected=300850718.4025796"
+    },
+    {
+      "name": "cf.kr.principal",
+      "pass": true,
+      "detail": "got=130000000.0 expected=130000000"
+    },
+    {
+      "name": "cf.kr.gain",
+      "pass": true,
+      "detail": "got=170850718.4025796 expected=170850718.4025796"
+    },
+    {
+      "name": "cf.kr.tax",
+      "pass": true,
+      "detail": "got=26311010.633997258 expected=26311010.633997258"
+    },
+    {
+      "name": "cf.kr.after_tax",
+      "pass": true,
+      "detail": "got=274539707.76858234 expected=274539707.76858234"
+    },
+    {
+      "name": "cf.kr.real",
+      "pass": true,
+      "detail": "got=167543606.31212065 expected=167543606.31212065"
+    },
+    {
+      "name": "cf.kr.multiple",
+      "pass": true,
+      "detail": "got=2.3142362954044584 expected=2.3142362954044584"
+    },
+    {
+      "name": "cf.kr.principal_share_plus_gain_share",
+      "pass": true,
+      "detail": "got=1.0 expected=1.0"
+    },
+    {
+      "name": "cf.kr.gross.ref",
+      "pass": true,
+      "detail": "got=300850718.4 expected=300850718.4"
+    },
+    {
+      "name": "cf.tax0.after_eq_gross",
+      "pass": true,
+      "detail": "got=300850718.4025796 expected=300850718.4025796"
+    },
+    {
+      "name": "cf.tax0.tax_zero",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "cf.tax0.real_eq_after",
+      "pass": true,
+      "detail": "got=300850718.4025796 expected=300850718.4025796"
+    },
+    {
+      "name": "cf.tax60",
+      "pass": true,
+      "detail": "got=6057968.260173809 expected=6057968.260173809"
+    },
+    {
+      "name": "cf.tax15",
+      "pass": true,
+      "detail": "got=1514492.0650434522 expected=1514492.0650434522"
+    },
+    {
+      "name": "cf.rate0.gross_eq_principal",
+      "pass": true,
+      "detail": "got=23000000.0 expected=23000000"
+    },
+    {
+      "name": "cf.rate0.gain_zero",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "cf.rate0.tax_zero",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "cf.rate0.real",
+      "pass": true,
+      "detail": "got=20328648.6150189 expected=20328648.6150189"
+    },
+    {
+      "name": "cf.zero.gross",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "cf.zero.after_tax",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "cf.zero.real",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "cf.zero.multiple",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "cf.zero.principal_share",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "cf.1y.1pct",
+      "pass": true,
+      "detail": "got=1010045.9608871809 expected=1010045.960887181"
+    },
+    {
+      "name": "cf.1y.rows_len",
+      "pass": true,
+      "detail": "got=2 expected=2"
+    },
+    {
+      "name": "cf.rate_clamped_30",
+      "pass": true,
+      "detail": "got=3747379649.8699026 expected=3747379649.8699055"
+    },
+    {
+      "name": "cf.years_clamped_60",
+      "pass": true,
+      "detail": "got=60 expected=60"
+    },
+    {
+      "name": "cf.negative_initial_clamped",
+      "pass": true,
+      "detail": "got=6000000.0 expected=6000000"
+    },
+    {
+      "name": "cf.infl0.real_eq_after",
+      "pass": true,
+      "detail": "got=35707730.66238935 expected=35707730.66238935"
+    },
+    {
+      "name": "cf.infl10.real",
+      "pass": true,
+      "detail": "got=6003327.951547663 expected=6003327.951547663"
+    },
+    {
+      "name": "cf.rows.consistent",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dv.closed.on_value",
+      "pass": true,
+      "detail": "got=14802442.849183438 expected=14802442.849183444"
+    },
+    {
+      "name": "dv.closed.off_value",
+      "pass": true,
+      "detail": "got=10000000.0 expected=10000000"
+    },
+    {
+      "name": "dv.closed.final_net",
+      "pass": true,
+      "detail": "got=569324.7249685938 expected=569324.724968594"
+    },
+    {
+      "name": "dv.closed.final_monthly",
+      "pass": true,
+      "detail": "got=47443.72708071615 expected=47443.72708071617"
+    },
+    {
+      "name": "dv.closed.cash_cum",
+      "pass": true,
+      "detail": "got=4000000.0 expected=4000000.0"
+    },
+    {
+      "name": "dv.closed.drip_diff",
+      "pass": true,
+      "detail": "got=4802442.849183438 expected=4802442.849183444"
+    },
+    {
+      "name": "dv.closed.cum_net",
+      "pass": true,
+      "detail": "got=4802442.849183439 expected=4802442.849183444"
+    },
+    {
+      "name": "dv.closed.final_yield",
+      "pass": true,
+      "detail": "got=4.0 expected=4.0"
+    },
+    {
+      "name": "dv.closed.yield_year5",
+      "pass": true,
+      "detail": "got=4.0 expected=4.0"
+    },
+    {
+      "name": "dv.tax.on_value",
+      "pass": true,
+      "detail": "got=13948686.489034493 expected=13948686.489034506"
+    },
+    {
+      "name": "dv.tax.off_value",
+      "pass": true,
+      "detail": "got=10000000.0 expected=10000000"
+    },
+    {
+      "name": "dv.tax.cash_cum",
+      "pass": true,
+      "detail": "got=3384000.0 expected=3384000.0"
+    },
+    {
+      "name": "dv.tax.final_net",
+      "pass": true,
+      "detail": "got=456573.1165256976 expected=456573.116525698"
+    },
+    {
+      "name": "dv.equal_growth.yield_stays",
+      "pass": true,
+      "detail": "got=3.5000000000000004 expected=3.5"
+    },
+    {
+      "name": "dv.equal_growth.yield_stays_y7",
+      "pass": true,
+      "detail": "got=3.5000000000000004 expected=3.5"
+    },
+    {
+      "name": "dv.yield_grows_y5",
+      "pass": true,
+      "detail": "got=3.239884679356708 expected=3.239884679356708"
+    },
+    {
+      "name": "dv.yield_grows_y10",
+      "pass": true,
+      "detail": "got=3.5668917062481666 expected=3.566891706248166"
+    },
+    {
+      "name": "dv.recursion.20y",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dv.recursion.drip_diff",
+      "pass": true,
+      "detail": "got=96407627.14461026 expected=96407627.14461026"
+    },
+    {
+      "name": "dv.recursion.contrib_total",
+      "pass": true,
+      "detail": "got=120000000.0 expected=120000000"
+    },
+    {
+      "name": "dv.yield0.final_net",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "dv.yield0.drip_diff",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "dv.yield0.on_value",
+      "pass": true,
+      "detail": "got=16288946.267774418 expected=16288946.26777442"
+    },
+    {
+      "name": "dv.neg_price.yield_y2",
+      "pass": true,
+      "detail": "got=5.0 expected=5.0"
+    },
+    {
+      "name": "dv.neg_price.on_value_y1",
+      "pass": true,
+      "detail": "got=8400000.0 expected=8400000.0"
+    },
+    {
+      "name": "dv.achieve.status",
+      "pass": true,
+      "detail": "got='ok' expected='ok'"
+    },
+    {
+      "name": "dv.achieve.year_index",
+      "pass": true,
+      "detail": "got=12 expected=12"
+    },
+    {
+      "name": "dv.achieve.years",
+      "pass": true,
+      "detail": "got=11.33365633096746 expected=11.333656330967449"
+    },
+    {
+      "name": "dv.achieve.monthly",
+      "pass": true,
+      "detail": "got=51315.135210502594 expected=51315.13521050261"
+    },
+    {
+      "name": "dv.achieve.months_round",
+      "pass": true,
+      "detail": "got=4 expected=4"
+    },
+    {
+      "name": "dv.achieve.within1.status",
+      "pass": true,
+      "detail": "got='ok' expected='ok'"
+    },
+    {
+      "name": "dv.achieve.within1.years_lt_1",
+      "pass": true,
+      "detail": "0.30000000000000004"
+    },
+    {
+      "name": "dv.achieve.within1.years",
+      "pass": true,
+      "detail": "got=0.30000000000000004 expected=0.30000000000000004"
+    },
+    {
+      "name": "dv.achieve.none",
+      "pass": true,
+      "detail": "got='none' expected='none'"
+    },
+    {
+      "name": "dv.achieve.none.last",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dv.achieve.notarget",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dv.achieve.default_kr.status",
+      "pass": true,
+      "detail": "got='ok' expected='ok'"
+    },
+    {
+      "name": "dv.achieve.default_kr.year_gt_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dv.default_kr.on_value",
+      "pass": true,
+      "detail": "got=273388512.0007893 expected=273388512.0007893"
+    },
+    {
+      "name": "dv.default_kr.on_gt_off",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dv.horizon.rows_len",
+      "pass": true,
+      "detail": "got=61 expected=61"
+    },
+    {
+      "name": "dv.both_neg20.yield",
+      "pass": true,
+      "detail": "got=5.0 expected=5.0"
+    },
+    {
+      "name": "dv.both_neg20.on_value",
+      "pass": true,
+      "detail": "got=850000.0 expected=850000.0"
+    },
+    {
+      "name": "dv.off.cash_cum_pos",
+      "pass": true,
+      "detail": "got=10714305.94426614 expected=10714305.94426614"
+    },
+    {
+      "name": "dv.off.cash_positive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "dv.off.drip_diff_positive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fi.target_today.4pct",
+      "pass": true,
+      "detail": "got=750000000.0 expected=750000000"
+    },
+    {
+      "name": "fi.n",
+      "pass": true,
+      "detail": "got=20 expected=20"
+    },
+    {
+      "name": "fi.target_nom",
+      "pass": true,
+      "detail": "got=1228962330.2177956 expected=1228962330.2177956"
+    },
+    {
+      "name": "fi.projected",
+      "pass": true,
+      "detail": "got=608036441.7293595 expected=608036441.7293599"
+    },
+    {
+      "name": "fi.real_at",
+      "pass": true,
+      "detail": "got=371066972.5867048 expected=371066972.586705"
+    },
+    {
+      "name": "fi.surplus",
+      "pass": true,
+      "detail": "got=-620925888.4884361 expected=-620925888.4884357"
+    },
+    {
+      "name": "fi.target_today.3_5pct",
+      "pass": true,
+      "detail": "got=857142857.1428571 expected=857142857.1428571"
+    },
+    {
+      "name": "fi.target_today.3pct",
+      "pass": true,
+      "detail": "got=1000000000.0 expected=1000000000"
+    },
+    {
+      "name": "fi.lower_swr_bigger_target",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fi.fire_years.loop",
+      "pass": true,
+      "detail": "got=33 expected=33"
+    },
+    {
+      "name": "fi.fire_age.loop",
+      "pass": true,
+      "detail": "got=68 expected=68"
+    },
+    {
+      "name": "fi.fire_years.found",
+      "pass": true,
+      "detail": "33"
+    },
+    {
+      "name": "fi.short.case_is_short",
+      "pass": true,
+      "detail": "-1276118430.3366237"
+    },
+    {
+      "name": "fi.needed.formula",
+      "pass": true,
+      "detail": "got=3516093.574591954 expected=3516093.574591954"
+    },
+    {
+      "name": "fi.needed.extra",
+      "pass": true,
+      "detail": "got=3216093.574591954 expected=3216093.574591954"
+    },
+    {
+      "name": "fi.needed.reaches_target",
+      "pass": true,
+      "detail": "got=1474754796.2613537 expected=1474754796.2613547"
+    },
+    {
+      "name": "fi.r0.target_today",
+      "pass": true,
+      "detail": "got=600000000.0 expected=600000000.0"
+    },
+    {
+      "name": "fi.r0.projected",
+      "pass": true,
+      "detail": "got=130000000.0 expected=130000000"
+    },
+    {
+      "name": "fi.r0.needed",
+      "pass": true,
+      "detail": "got=2458333.3333333335 expected=2458333.3333333335"
+    },
+    {
+      "name": "fi.r0.fire_years",
+      "pass": true,
+      "detail": "got=25 expected=25"
+    },
+    {
+      "name": "fi.r0.fire_age",
+      "pass": true,
+      "detail": "got=55 expected=55"
+    },
+    {
+      "name": "fi.r0.target_today",
+      "pass": true,
+      "detail": "got=300000000.0 expected=300000000"
+    },
+    {
+      "name": "fi.already.fire_years",
+      "pass": true,
+      "detail": "got=0 expected=0"
+    },
+    {
+      "name": "fi.already.fire_age",
+      "pass": true,
+      "detail": "got=50 expected=50"
+    },
+    {
+      "name": "fi.already.surplus_positive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fi.never.fire_years_none",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fi.never.fire_age_none",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fi.never.needed",
+      "pass": true,
+      "detail": "got=1695146.5614758837 expected=1695146.5614758837"
+    },
+    {
+      "name": "fi.tier.lean",
+      "pass": true,
+      "detail": "got=860273631.1524569 expected=860273631.1524569"
+    },
+    {
+      "name": "fi.tier.regular",
+      "pass": true,
+      "detail": "got=1228962330.2177956 expected=1228962330.2177956"
+    },
+    {
+      "name": "fi.tier.fat",
+      "pass": true,
+      "detail": "got=1843443495.3266935 expected=1843443495.3266935"
+    },
+    {
+      "name": "fi.cov.regular",
+      "pass": true,
+      "detail": "got=0.49475596344893974 expected=0.49475596344893974"
+    },
+    {
+      "name": "fi.cov.lean",
+      "pass": true,
+      "detail": "got=0.7067942334984854 expected=0.7067942334984854"
+    },
+    {
+      "name": "fi.withdraw.nom",
+      "pass": true,
+      "detail": "got=2026788.139097865 expected=2026788.139097865"
+    },
+    {
+      "name": "fi.withdraw.real",
+      "pass": true,
+      "detail": "got=1236889.9086223494 expected=1236889.9086223494"
+    },
+    {
+      "name": "fi.zero_expense.target",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "fi.zero_expense.fire_years",
+      "pass": true,
+      "detail": "got=0 expected=0"
+    },
+    {
+      "name": "fi.clamp.retire_gt_age",
+      "pass": true,
+      "detail": "got=36 expected=36"
+    },
+    {
+      "name": "fi.clamp.n_at_least_1",
+      "pass": true,
+      "detail": "got=1 expected=1"
+    },
+    {
+      "name": "fi.clamp.age_min_15",
+      "pass": true,
+      "detail": "got=15 expected=15"
+    },
+    {
+      "name": "fi.clamp.retire_max_95",
+      "pass": true,
+      "detail": "got=95 expected=95"
+    },
+    {
+      "name": "fi.clamp.swr_min_1",
+      "pass": true,
+      "detail": "got=1200000000.0 expected=1200000000.0"
+    },
+    {
+      "name": "fi.infl0.target_nom_eq_today",
+      "pass": true,
+      "detail": "got=750000000.0 expected=750000000.0"
+    },
+    {
+      "name": "fi.infl2_5.target_nom_larger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fi.extra_zero_when_enough",
+      "pass": true,
+      "detail": "got=0.0 expected=0.0"
+    },
+    {
+      "name": "live.cases_built",
+      "pass": true,
+      "detail": "total=46"
+    }
+  ],
+  "reference": {
+    "compoundDefaultKRW": 274539707.76858234,
+    "dividendDefaultKRW": {
+      "final_net": 8602689.780315358,
+      "final_monthly": 716890.8150262799,
+      "on_value": 319662611.068094,
+      "off_value": 224928701.66877475,
+      "drip_diff": 94733909.39931926,
+      "achieve": {
+        "status": "ok",
+        "years": 23.551239252569506,
+        "year_index": 24,
+        "monthly": 1040588.5516019269,
+        "prev_monthly": 950142.691899785
+      }
+    },
+    "fireDefaultKRW": {
+      "target_today": 750000000.0,
+      "target_nom": 1228962330.2177956,
+      "projected": 608036441.7293595,
+      "surplus": -620925888.4884361,
+      "fire_age": 68,
+      "needed": 2262183.2574969553,
+      "extra": 1262183.2574969553
+    }
+  }
+}
