@@ -297,6 +297,7 @@
     rpLInitial: ['Initial investment', '초기 투자금'],
     rpLContrib: ['Contributions', '적립'],
     rpLRate: ['Return · compounding', '수익률 · 복리'],
+    rpLInfl: ['inflation', '물가'],
     rpLNominal: ['Nominal (pre-tax)', '명목 자산 (세전)'],
     rpLTax: ['Tax', '세금'],
     rpLAfterTax: ['After-tax value', '세후 자산'],
@@ -344,6 +345,7 @@
     stDisclaimer: ['For education only — not investment, tax or legal advice.', '교육·참고용이며 투자·세무·법률 자문이 아닙니다.'],
     idxYears: ['years', '년'],
     idxPerMonth: ['/mo', '/월'],
+    rpLInfl2: ['inflation', '물가'],
 
     /* ---- FAQ ---- */
     faqNo: ['FAQ', '자주 묻는 질문'],
@@ -364,22 +366,22 @@
     /* ---- Gear / footer ---- */
     gearNo: ['GEAR', '관련 용품'],
     gearTitle: ['Desk picks for tracking your money', '재테크 기록에 어울리는 책상 용품'],
-    gearSub: ['Optional picks from AliExpress that pair with this calculator — a financial calculator, a ledger notebook, a laptop stand, a desk organizer and a budget planner.', '이 계산기와 함께 쓰기 좋은 알리익스프레스 추천 용품입니다 — 금융 계산기, 가계부 노트, 노트북 거치대, 책상 정리 소품, 예산 플래너.'],
+    gearSub: ['Optional picks from AliExpress that pair with this calculator — an HP 12c financial calculator, an accounting ledger book, an adjustable laptop stand, a PU leather desk pad and a 48-month budget planner.', '이 계산기와 함께 쓰기 좋은 알리익스프레스 추천 용품입니다 — HP 12c 금융 계산기, 회계 장부 노트, 높이 조절 노트북 거치대, PU 가죽 책상 매트, 48개월 예산 플래너.'],
     gear1Cat: ['Financial calculator', '금융 계산기'],
-    gear1Name: ['Financial Calculator with Time Value of Money Keys', '재무용 금융 계산기 (화폐의 시간가치 키)'],
+    gear1Name: ['HP 12c Financial Calculator — Time Value of Money Keys', 'HP 12c 재무용 금융 계산기 — 화폐의 시간가치 키'],
     gear1Desc: ['Check compound growth, loan payments and present value by hand with the classic N / I / PV / PMT / FV keys.', 'N / I / PV / PMT / FV 키로 복리 성장·대출 상환·현재 가치를 직접 검산할 수 있습니다.'],
     gear2Cat: ['Ledger notebook', '가계부 노트'],
-    gear2Name: ['A5 Hardcover Cash Ledger & Expense Notebook', 'A5 하드커버 가계부·수입지출 노트'],
+    gear2Name: ['Accounting Ledger Book 8.5×6 — Spiral Expense Tracker Notebook', '회계 장부 노트 8.5×6 — 스프링 제본 수입지출 기록장'],
     gear2Desc: ['Write down monthly income, savings and dividends by hand — a simple record that keeps your FIRE plan on track.', '월 수입·저축·배당금을 손으로 기록하며 FIRE 계획을 꾸준히 점검해 보세요.'],
     gear3Cat: ['Laptop stand', '노트북 거치대'],
-    gear3Name: ['Adjustable Aluminum Laptop Stand (11–17 inch)', '높이 조절 알루미늄 노트북 거치대 (11~17인치)'],
+    gear3Name: ['Adjustable Aluminum Laptop Stand — 6-Level Height, Foldable (8–16 inch)', '높이 6단계 조절 알루미늄 노트북 거치대 (8~16인치, 접이식)'],
     gear3Desc: ['Raise your screen to eye level for long sessions reviewing your portfolio and comparing scenarios.', '포트폴리오 점검·시나리오 비교처럼 오래 앉아 있을 때 화면을 눈높이로 올려 줍니다.'],
-    gear4Cat: ['Desk organizer', '책상 정리'],
-    gear4Name: ['Leather Desk Pad & Cable Organizer Set', '가죽 책상 매트·케이블 정리 세트'],
-    gear4Desc: ['A clean, tidy desk for your monthly money review — calculator, notebook and cables in one place.', '월간 재테크 점검 때 계산기·노트·케이블을 한자리에 두는 깔끔한 책상 매트.'],
+    gear4Cat: ['Desk mat', '책상 매트'],
+    gear4Name: ['Large PU Leather Desk Pad / Desk Blotter (Non-Slip, Waterproof)', '대형 PU 가죽 책상 매트·데스크 패드 (미끄럼 방지·방수)'],
+    gear4Desc: ['A clean, tidy desk for your monthly money review — calculator, notebook and mouse on one protective mat.', '월간 재테크 점검 때 계산기·노트·마우스를 한자리에 두는 넓은 보호 매트.'],
     gear5Cat: ['Budget planner', '예산 플래너'],
-    gear5Name: ['Spiral-Bound Monthly Budget & Savings Tracker Planner', '스프링 월간 예산·저축 트래커 플래너'],
-    gear5Desc: ['A 12-month budget and savings tracker to turn your monthly savings number into a habit.', '12개월 예산·저축 기록으로 월 저축액을 습관으로 만들어 줍니다.'],
+    gear5Name: ['48-Month Spiral Monthly Bill & Budget Planner Notebook', '48개월 스프링 월간 가계부·예산 플래너 노트'],
+    gear5Desc: ['A 48-month bill and budget tracker to turn your monthly savings number into a habit.', '48개월치 납부·예산 기록으로 월 저축액을 습관으로 만들어 줍니다.'],
     gearCta: ['View on AliExpress ↗', '알리익스프레스에서 보기 ↗'],
     disclosure: ['Disclosure: As an AliExpress Affiliate, we earn from qualifying purchases at no extra cost to you. 고지: 이 사이트는 알리익스프레스 제휴 프로그램에 참여하고 있으며, 자격 있는 구매가 발생하면 추가 비용 없이 수수료를 받습니다.', 'Disclosure: As an AliExpress Affiliate, we earn from qualifying purchases at no extra cost to you. 고지: 이 사이트는 알리익스프레스 제휴 프로그램에 참여하고 있으며, 자격 있는 구매가 발생하면 추가 비용 없이 수수료를 받습니다.'],
     footerText1: ['Compound Interest, Dividend & FIRE Lab — a free personal-finance calculator by Everyday Smart Living', '복리·배당·FIRE 랩 — Everyday Smart Living이 만든 무료 재테크 계산기'],
@@ -1082,7 +1084,7 @@
       t('cfBdContrib') + ': ' + (r.contribFreq === 'annual'
         ? tpl('cfBdContribAnnualTpl', { amt: fmtMoney(r.contrib), years: r.years })
         : tpl('cfBdContribTpl', { amt: fmtMoney(r.contrib), years: r.years })),
-      t('cfRateLabel') + ': ' + pct1(r.rate * 100) + '% · ' + t(r.m === 12 ? 'cfCompMonthly' : r.m === 4 ? 'cfCompQuarterly' : 'cfCompAnnual') + ' · ' + t('cfInflLabel') + ' ' + pct1(r.infl * 100) + '%',
+      t('cfRateLabel') + ': ' + pct1(r.rate * 100) + '% · ' + t(r.m === 12 ? 'cfCompMonthly' : r.m === 4 ? 'cfCompQuarterly' : 'cfCompAnnual') + ' · ' + t('rpLInfl') + ' ' + pct1(r.infl * 100) + '%',
       t('cfOutGrossLabel') + ': ' + fmtMoney(r.gross),
       t('cfBdTax') + ': ' + tpl('cfBdTaxTpl', { amt: fmtMoney(r.tax), rate: pct1(r.taxRate * 100) }),
       t('cfOutAfterTaxLabel') + ': ' + fmtMoney(r.afterTax),
@@ -1343,7 +1345,7 @@
     cfRows.push(kvRow(t('rpLContrib'), cf.contribFreq === 'annual'
       ? tpl('cfBdContribAnnualTpl', { amt: fmtMoney(cf.contrib), years: cf.years })
       : tpl('cfBdContribTpl', { amt: fmtMoney(cf.contrib), years: cf.years })));
-    cfRows.push(kvRow(t('rpLRate'), pct1(cf.rate * 100) + '% · ' + t(cf.m === 12 ? 'cfCompMonthly' : cf.m === 4 ? 'cfCompQuarterly' : 'cfCompAnnual') + ' · ' + t('cfInflLabel') + ' ' + pct1(cf.infl * 100) + '%'));
+    cfRows.push(kvRow(t('rpLRate'), pct1(cf.rate * 100) + '% · ' + t(cf.m === 12 ? 'cfCompMonthly' : cf.m === 4 ? 'cfCompQuarterly' : 'cfCompAnnual') + ' · ' + t('rpLInfl') + ' ' + pct1(cf.infl * 100) + '%'));
     cfRows.push(kvRow(t('rpLNominal'), fmtMoney(cf.gross)));
     cfRows.push(kvRow(t('rpLTax'), tpl('cfBdTaxTpl', { amt: fmtMoney(cf.tax), rate: pct1(cf.taxRate * 100) })));
     cfRows.push(kvRow(t('rpLAfterTax'), fmtMoney(cf.afterTax)));
@@ -1904,8 +1906,9 @@
         mutate(d);
         writeCf(d.cf); writeDv(d.dv); writeFi(d.fi);
         recalcAll();
-        saveScenario(t(nameKey), false);
-        track('example_scenario', { name: t(nameKey) });
+        var nm = t(nameKey).replace(/^＋\s*/, '');
+        saveScenario(nm, false);
+        track('example_scenario', { name: nm });
       });
     }
     exampleScenario('rp-example-a', 'rpExampleA', function () { /* defaults: 7% */ });
